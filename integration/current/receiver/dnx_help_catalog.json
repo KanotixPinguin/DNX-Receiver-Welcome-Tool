@@ -1,0 +1,2769 @@
+{
+  "version": "PC111-HILFE-1",
+  "language": "de",
+  "scope": "public-dnx-integration",
+  "topics": [
+    {
+      "id": "start",
+      "title": "Sicherer Einstieg",
+      "summary": "Erst Profil und Signal prüfen, dann bewusst bedienen. Hilfe ändert den Empfang nicht.",
+      "body": [
+        "Im Receiver hörst du das aktuell eingestellte Signal. Das ausgewählte Profil bestimmt den angebotenen Empfangsbereich; Frequenz und Empfangsart bestimmen dein Signal darin. Eine Karte, ein Decoderfenster oder eine Simulation allein ist kein Nachweis eines empfangenen Signals.",
+        "Vorgehen: 1. Erlaubtes Profil und Empfangsbereich ansehen. 2. Signal bzw. vorhandenes Bookmark auswählen. 3. Passende Empfangsart/Decoder wählen. 4. Bei notwendigen Profilwechseln die angezeigte Bestätigung lesen. Erst die zugehörige Bedienaktion ändert den Empfang; diese Hilfe stimmt niemals ab.",
+        "Maushinweise erscheinen beim ruhigen Überfahren und bei Tastaturfokus. „?“ öffnet die passende Beschreibung. Die zentrale Hilfe ist durchsuchbar. Auf Touchgeräten sind die „?“-Schaltflächen nutzbar. Hilfe-Schließen und Escape schließen nur die Hilfe; Empfangsfenster bleiben unberührt.",
+        "Die Texte erklären den eingebauten Stand in der DNX-Integration. Externe Dienste, Empfangsbedingungen, verfügbare Decoder und Rollenrechte können Funktionen begrenzen. Inhalte fremder, getrennt eingebetteter Webseiten haben ihre eigene Hilfe.",
+        "Wartezeit oder Sperre beim Umschalten? In „Gastpausen und Anmeldung“, „Umschaltschutz, Verwarnungen und Sperren“ sowie „Warnmeldungen schließen und ausblenden“ stehen die Unterschiede, die geltenden Wartezeiten und das Vorgehen bei einer fehlenden Meldung. Diese Themen sind über die Hilfe-Suche erreichbar."
+      ],
+      "group": "Grundlagen",
+      "selectors": "",
+      "document_id": "help-weitere"
+    },
+    {
+      "id": "receiver",
+      "title": "Receiver: Frequenz und Empfangsart",
+      "summary": "Frequenz, Schrittweite, Modulation, Filter und Lautstärke bewusst einstellen.",
+      "body": [
+        "Die Frequenzanzeige zeigt die Empfangsfrequenz; beachte die ausgewählte Einheit. Ein Zahlenwert in MHz ist nicht derselbe Zahlenwert in Hz. Die Schrittweite bestimmt, wie weit die Abstimmung pro Schritt springt. Im Profilbereich bleiben, statt einen unpassenden Decoder auf ein fremdes Band anzuwenden.",
+        "AM für passende amplitudenmodulierte Signale, FM/WFM für passende FM-Signale, USB/LSB für das richtige Seitenband und CW für schmale Morse-Signale wählen. Filtergrenzen legen den durchgelassenen Audiobereich fest. Squelch unterdrückt schwache Signale; zu hoch eingestellter Squelch kann ein gewünschtes Signal stummschalten. Lautstärke ist davon getrennt.",
+        "Green Tuning markiert die gewählte Abstimmung. Yellow Hover zeigt eine Mausposition, ohne dass dadurch schon abgestimmt wird. Ein Klick oder eine ausdrücklich vorgesehene Abstimmaktion kann die Frequenz ändern. Farb-/Darstellungsregler verändern keine Antenne und schaffen keinen zusätzlichen Empfang.",
+        "Bedienrechte und Gastpausen gelten auch für alternative Oberflächen. Ein sichtbarer Knopf ist keine zusätzliche Freigabe."
+      ],
+      "group": "Grundlagen",
+      "selectors": "#openwebrx-panel-receiver,.webrx-actual-freq",
+      "document_id": "help-standarddecoder"
+    },
+    {
+      "id": "profiles",
+      "title": "Profile ansehen und umschalten",
+      "summary": "„Ansehen“ öffnet nur die Liste; eine Auswahl zum Umschalten kann den gemeinsamen Empfänger beeinflussen.",
+      "body": [
+        "Profile bündeln einen Empfangsbereich und passende Geräteeinstellungen. „Profile ansehen“ und die Profiltabelle dienen zunächst der Information. Erst die ausdrücklich vorgesehene Profilauswahl schaltet um. Das kann auch andere Hörer desselben Empfängers betreffen.",
+        "Es werden die für deine Rolle freigegebenen Profile angeboten. Mindestrolle und Bedienrechte bleiben zusätzlich maßgeblich. Die Symbole kennzeichnen die Nutzung, etwa Satellit, Flugfunk, Sonde oder Rundfunk; sie ändern weder Profil-ID noch tatsächlichen Empfangsbereich.",
+        "Die Profiltabelle lässt sich durchsuchen. Geräte-/Antennenlegenden helfen bei der Zuordnung. Einen Profilwechsel für Satelliten- oder Sondenempfang erst nach Lesen des Zielprofils bestätigen. Ein abgebrochener Bestätigungsdialog soll keinen Zielwechsel auslösen.",
+        "Für Gäste gelten getrennte feste Pausen: 120 Sekunden nach einem Profil-/Quellenwechsel und 30 Sekunden zwischen Frequenz-/Bookmarkwechseln. „Profile ansehen“ allein startet keinen Profilwechsel. Eine Wartezeit ist keine 15-Minuten-Sperre; zusätzliche Rollenrechte, Profilsperren und der automatische Schutz bleiben unabhängig wirksam. Siehe „Gastpausen und Anmeldung“ und „Umschaltschutz, Verwarnungen und Sperren“."
+      ],
+      "group": "Grundlagen",
+      "selectors": "#dnx-pt-window,#dnx-profil-liste,#dnx-profil-ansehen,#openwebrx-sdr-profiles-listbox",
+      "document_id": "help-gast-rechte"
+    },
+    {
+      "id": "guest",
+      "title": "Gastpausen und Anmeldung",
+      "summary": "Gäste: 120 s zwischen Profilwechseln, 30 s zwischen Frequenz-/Bookmarkwechseln.",
+      "body": [
+        "Gäste dürfen erlaubte Profile weiter umschalten und innerhalb des Profils abstimmen. Zwischen expliziten Profil-/Quellenwechseln liegen 120 Sekunden; zwischen Frequenz-/Bookmarkwechseln 30 Sekunden. Die verbleibende Zeit steht im Receiver. Ein abgewiesener Versuch verlängert diese feste Frist nicht.",
+        "Die Prüfung erfolgt auf dem Server je tatsächlich sichtbarer Verbindungsadresse, nicht nur in der Oberfläche. Weitere Tabs, ein anderer Browser hinter derselben Adresse oder Neuladen setzen die Pause nicht zurück. Hinter einer gemeinsam sichtbaren öffentlichen Adresse kann die Pause geteilt werden. Andere Gastadressen werden nicht durch eine gemeinsame Empfänger-Ruhezeit gesperrt.",
+        "Serverseitig bestätigte angemeldete User, Extended und Admins bekommen diese zusätzlichen Gastpausen nicht. Ihre sonstigen Rollen-/Profilrechte bleiben bestehen. Registrierung allein genügt nicht: mit einem aktiven Konto anmelden; gegebenenfalls ist eine Freischaltung erforderlich.",
+        "Audio-/Lautstärkebedienung und reine Anzeigeaktionen sind keine Profilwechsel. Bereits bestehende administrative Sperren bleiben wirksam. Hilfe-Aufruf oder Download einer Anleitung erteilen keine zusätzlichen Bedienrechte.",
+        "Beispiel: Nach einem erlaubten Profilwechsel darf ein Gast erst nach 120 Sekunden erneut das Profil wechseln. Für eine weitere Frequenz-/Bookmarkänderung gilt die eigene 30-Sekunden-Frist. Die angezeigte Restzeit zählt die noch offene Pause herunter; nicht erneut 120 bzw. 30 Sekunden ab dem Lesen der Meldung warten.",
+        "Schließen oder Ausblenden eines Wartehinweises beendet nur dessen Anzeige, nicht die serverseitige Pause. Eine fehlende Warnmeldung ist keine Freigabe. Restzeitstatus prüfen und die Frist abwarten. Werden Aktionen auch danach abgelehnt, Profilberechtigung und eine mögliche Schutz-/Administratorsperre prüfen lassen; siehe „Umschaltschutz, Verwarnungen und Sperren“."
+      ],
+      "group": "Konten & Rechte",
+      "selectors": "#dnx-guest-cooldown,#dnx-access-panel",
+      "document_id": "help-gast-rechte"
+    },
+    {
+      "id": "protection",
+      "title": "Umschaltschutz, Verwarnungen und Sperren",
+      "summary": "Automatischer Schutz ist eingeschaltet. Gastpause, Rollenrecht und echte Schutzsperre sind verschiedene Begrenzungen.",
+      "body": [
+        "Gastpause: Nicht angemeldete Gäste warten 120 Sekunden zwischen Profil-/Quellenwechseln und 30 Sekunden zwischen Frequenz-/Bookmarkwechseln. Diese festen Fristen sind keine Strafsperre. Ein abgewiesener Versuch verlängert sie nicht. Die Frist bleibt beim Neuladen und in weiteren Tabs derselben sichtbaren Verbindungsadresse bestehen.",
+        "Rollen-/Profilsperre: Ein gesperrtes oder für deine Rolle nicht freigegebenes Profil wird durch Abwarten nicht automatisch erlaubt. Sichtbarkeit eines Profils und das Recht, es umzuschalten, sind getrennt. Auch ein angemeldetes Konto erhält nicht automatisch alle Bedienrechte. Bestehende administrative Sperren bleiben unabhängig von den Gastpausen wirksam.",
+        "Automatischer Schutz: Unter „Sperren & Schutz“ (/admin/schutz auf der Verwaltungsoberfläche) ist der automatische Rausschmeißer wieder eingeschaltet. Er überwacht auffälliges ständiges Trennen und Verbinden. Profilumschaltungen können dabei neue Verbindungsaufbauten auslösen. Nicht jeder abgewiesene Frequenz- oder Profilklick ist automatisch eine neue Schutzverwarnung.",
+        "Aktuell gespeicherte Schutzwerte: Beobachtungsfenster 180 Sekunden, Auffälligkeitsschwelle 10 Verbindungswechsel, zwei Verwarnungen vor einer automatischen Sperre und 15 Minuten automatische Sperrdauer; Aktion „warn+sperre“. Die 180 Sekunden sind ein Schutz-Beobachtungswert, keine zusätzliche feste Umschaltpause. Diese Werte sind von den Gastpausen 120/30 Sekunden getrennt. Bei späteren Änderungen gelten die aktuellen Einstellungen im Adminbereich.",
+        "Verwarnung und Sperre: Eine Verwarnung fordert zum Unterlassen des auffälligen Verbindungswechsels auf. Bei weiterer Auffälligkeit nach den eingestellten Verwarnungen kann eine zeitliche Schutzsperre folgen. Eine echte Schutz-/Administratorsperre kann den Zugriff auf den Empfänger blockieren und dauert nicht nur 30 oder 120 Sekunden. Den angezeigten Sperrgrund und die verbleibende Sperrdauer beachten.",
+        "Manuelle Sperren verwaltet ein berechtigter Administrator ebenfalls unter „Sperren & Schutz“: zeitlich von 15 Minuten bis dauerhaft. Aufhebung und Freigaben sind Adminaktionen. Weder Anmeldung noch Hilfe-Aufruf, Popup-Schließen, ein neuer Tab oder Neuladen heben eine bestehende Sperre auf. Aktive Admin-Konten sind von der automatischen Schutzsperre ausgenommen; dies ist keine allgemeine Freigabe für Gäste oder andere Rollen.",
+        "Für Administratoren: Einschaltstatus, Beobachtungsfenster, Schwelle, Verwarnungszahl, Sperrdauer und Aktion im Abschnitt „Automatischer Rausschmeißer“ prüfen und bewusst speichern. „Meldung sichtbar“ steht derzeit auf 20 Sekunden und betrifft die Schutz-Hinweise, nicht die Umschalt-Wartezeit. „Nur warnen“ ist nicht dasselbe wie „warn+sperre“. Bestehende Sperren, Verlauf und Sprachtexte werden auf derselben Verwaltungsseite verwaltet.",
+        "Wenn eine Meldung fehlt: Nicht weiter schnell umschalten und nicht versuchen, eine Sperre über Neuladen zu umgehen. Die Gast-Restzeit im Receiver kontrollieren und eine gesetzte Meldungs-Ausblendung beachten. Bleibt die Bedienung nach Ablauf blockiert, dem Administrator Uhrzeit, Gast-/Anmeldestatus, Zielprofil und sichtbaren Meldungstext nennen. Fehlende Popups bedeuten nicht, dass der Server die Aktion erlaubt. Die Hilfe selbst prüft oder ändert keine Sperre."
+      ],
+      "group": "Konten & Rechte",
+      "selectors": "",
+      "document_id": "help-gast-rechte"
+    },
+    {
+      "id": "notice-visibility",
+      "title": "Warnmeldungen schließen und ausblenden",
+      "summary": "Meldungen bis zum Neuladen je Meldungsart ausblenden; Sperre und Restzeit bleiben wirksam.",
+      "body": [
+        "Ein Wartehinweis beim Frequenzwechsel bedeutet für Gäste eine eigene 30-Sekunden-Pause; beim Profil-/Quellenwechsel sind es 120 Sekunden. Schutzverwarnungen und echte Sperren sind andere Meldungsarten. Den konkreten Grund lesen, statt alle Hinweise als dieselbe Sperre zu behandeln.",
+        "„Schließen“ bzw. „Zum Schließen anklicken“ schließt die aktuelle Meldung. Allein dadurch wird keine künftige Meldung abgeschaltet. Bei Meldungen mit dem Kontrollkästchen „Diese Meldungsart bis zum Neuladen nicht mehr anzeigen“ lässt sich zusätzlich genau diese Meldungsart im aktuellen Tab ausblenden.",
+        "Die Ausblendung gilt auch für unterstützte Warte-/Sperrwarnungen, nicht nur für allgemeine Hinweise. Andere Meldungsarten bleiben davon unberührt. Die Auswahl wird nur im laufenden Seitendokument gehalten, nicht dauerhaft gespeichert; nach Neuladen sind diese Meldungsarten wieder zugelassen.",
+        "Wichtig: Ausblenden ist keine Entsperrung. Serverseitige Gastpause, Countdown, Rollenrechte und Schutzsperren bleiben erhalten. Der Restzeitstatus im Receiver wird durch das Schließen oder Ausblenden des Popups nicht aufgehoben. Ein Sperrbildschirm ist keine Bedienfreigabe und wird nicht durch das Schließen eines Hinweis-Popups umgangen.",
+        "Bei fehlender Warnung zuerst den verbleibenden Gaststatus und eine möglicherweise ausgeblendete Meldungsart prüfen. Ein Neuladen setzt nur die tablokale Meldungsausblendung zurück, nicht die serverseitige Wartezeit oder Sperre. Erscheint danach bei weiterhin blockierter Bedienung kein Hinweis, den Fehler dem Administrator melden; eine vollständig reparierte Warnanzeige wird durch diese Hilfeseite nicht zugesichert."
+      ],
+      "group": "Konten & Rechte",
+      "selectors": "",
+      "document_id": "help-gast-rechte"
+    },
+    {
+      "id": "bookmarks",
+      "title": "Bookmarks: nativer Editor am Lesezeichensymbol",
+      "summary": "Name, exakte Hz-Frequenz, Modulation und Beschreibung gehören zum gespeicherten Bookmark.",
+      "body": [
+        "Der native Bookmark-Editor wird am Lesezeichensymbol geöffnet. Er ist nicht mit dem separaten Favoriten-/Scanner-Manager zu verwechseln. Im Editor Name, Frequenz in Hz, Modulation, gegebenenfalls Basisdemodulation und Beschreibung prüfen. „Im Scanner verwenden“ markiert die Eignung, erteilt aber kein Scanner-Bedienrecht.",
+        "Speichern schreibt den bearbeiteten Bookmark; Abbrechen verwirft den Entwurf. Die Bookmark-Suche filtert die angebotenen Einträge. Ein Bookmark kann eine echte Abstimmung auslösen und unterliegt denselben Rechten und Gastpausen wie manuelle Frequenzbedienung.",
+        "Die Sondenverknüpfung liest vorhandene Bookmarks mit Frequenz und Typ. Sie erfindet keine neuen Daten und ändert die ursprüngliche Bookmarkquelle nicht. Bei mehreren passenden Zielen ist eine bewusste Auswahl nötig."
+      ],
+      "group": "Favoriten & Scanner",
+      "selectors": "#openwebrx-dialog-bookmark,#openwebrx-dialog-search-bookmarks",
+      "document_id": "help-sonden"
+    },
+    {
+      "id": "scanner",
+      "title": "Favoriten und Scanner",
+      "summary": "Favoritenlisten verwalten; automatisches Abstimmen benötigt ein eigenes Bedienrecht.",
+      "body": [
+        "Der Frequenz-Manager verwaltet eigene Einträge mit Name, Frequenz, Modus, Kategorie und optionaler Beschreibung. „Aktuelle Frequenz“ übernimmt den gegenwärtigen Wert in einen Entwurf; vor dem Speichern kontrollieren. Suchen und Kategorie-/Modusfilter begrenzen die angezeigte Auswahl.",
+        "Scanner-Start kann wiederholt abstimmen. Verweilzeit bestimmt, wie lange ein Kanal beobachtet wird; Schwelle und Haltezeit beeinflussen die Signalerkennung und das Verbleiben auf einem Treffer. Stoppen beendet den Scan. Die Verfügbarkeit hängt vom eigenen Scannerrecht und vom Profilbereich ab. Sichtbare Favoriten sind nicht automatisch eine Scannerfreigabe.",
+        "Bereichsscans benötigen sinnvolle Start-/Endfrequenz und Schrittweite. Große Bereiche und sehr kurze Verweilzeiten erzeugen viele Abstimmungen. Kein Profil darf über den Scanner als Umgehung einer Sperre oder Gastpause genutzt werden.",
+        "CSV/JSON-Import ist eine Datenübernahme, keine automatische Empfangsfreigabe. Inhalt vor Übernahme prüfen, Dubletten beachten und vor größeren Änderungen exportieren. Download und Import-/Verwaltungsfunktionen bleiben rollenabhängig."
+      ],
+      "group": "Favoriten & Scanner",
+      "selectors": "#dnx-fm-window",
+      "document_id": "help-scanner"
+    },
+    {
+      "id": "decoder",
+      "title": "Decoder auswählen: Standard und 24 Zusatzdecoder",
+      "summary": "Decoderwahl ist keine automatische Wahl einer passenden Frequenz oder eines Profils.",
+      "body": [
+        "Standarddecoder bleiben in ihrer nativen Auswahl. Die 24 ergänzten Zusatzdecoder stehen im eigenen Fenster neben dem Receiver. Beim Neuladen wird dieses Fenster wieder angezeigt; Schließen gilt für die laufende Ansicht. Minimieren blendet den Inhalt aus, ohne eine eigenständige Empfangsgarantie zu geben. Am Titel verschieben, per Doppelklick wieder neben den Receiver zurücksetzen.",
+        "Zuerst ein tatsächlich passendes Signal im richtigen Profil einstellen. Dann Decoder und gegebenenfalls Basisdemodulation wählen. „Öffnen“ aktiviert den ausgewählten Zusatzdecoder am gegenwärtigen Signal; es ist kein automatischer Band-/Frequenz-Finder. Weder Rauschen noch eine berechnete Satellitenposition ergeben decodierte Nutzdaten.",
+        "Text erscheint erst nach echten Decoderereignissen. Bei Zeitcodes kann die Prüfung eines vollständigen Rahmens dauern; bei Bildern, Telemetrie und schwachen Digitalsignalen sind mehrere Sekunden oder längere Beobachtung nötig. Zu schmale Filter, falsches Seitenband, Übersteuerung und fehlende Signalbandbreite können die Decodierung verhindern.",
+        "Die Decoder-Einträge in der Hilfe beschreiben die im aktuellen Modusverzeichnis gefundenen Formate. Das garantiert weder ein gerade vorhandenes Signal noch die Verfügbarkeit jedes externen Dienstes. Verschlüsselte Inhalte werden dadurch nicht entschlüsselt."
+      ],
+      "group": "Decoder",
+      "selectors": "#dnx-custom-decoder-block,#openwebrx-panel-digimodes",
+      "document_id": "help-zusatzdecoder"
+    },
+    {
+      "id": "decoder-text",
+      "title": "Text-, Bild- und Telemetrieausgabe",
+      "summary": "Ausgaben folgen dem gewählten Signalformat; ein leeres Fenster kann schlicht fehlende gültige Daten bedeuten.",
+      "body": [
+        "Textdecoder geben erkannte Zeichen oder Meldungen aus. Raster-/Bilddecoder brauchen passende Bildübertragungen. Telemetriedecoder brauchen gültige Rahmen des vorgesehenen Satelliten bzw. Protokolls. Empfangene Inhalte und Fehler-/Statusmeldungen unterscheiden.",
+        "Vor Fehlersuche Profilbereich, exakte Frequenz, Formatvariante, Basisdemodulation und Signalqualität prüfen. Keine Ausgabe ist kein Grund, ungeprüft zwischen Profilen zu springen. Schließen eines Anzeigefensters ist von einem ausdrücklich vorgesehenen Stoppen der Empfangsverarbeitung zu unterscheiden.",
+        "SSTV/Fax benötigen die passende Übertragung und genügend Zeit für den Bildaufbau. Die ergänzten MFSK-Bild-/Feld-Hell-Fenster stellen nur Daten des jeweiligen Decoders dar, keine aus einer Karte erzeugten Empfangsbilder."
+      ],
+      "group": "Decoder",
+      "selectors": "#dnx-hf-window,#dnx-hf-output,#dnx-satellite-window,#openwebrx-panel-sstv-message,#openwebrx-panel-fax-message",
+      "document_id": "help-zusatzdecoder"
+    },
+    {
+      "id": "timecodes",
+      "title": "Zeitzeichen: DCF77, ALS162, MSF und JJY",
+      "summary": "Zum Senderformat und zur realen Frequenz passenden Zeitcodedecoder auswählen.",
+      "body": [
+        "DCF77 wird auf 77,5 kHz, ALS162 auf 162 kHz, MSF auf 60 kHz und JJY auf 40 bzw. 60 kHz empfangen. Ein passender Profilbereich und ausreichende Signalqualität sind erforderlich. Die Decoder sind keine unabhängige Referenzuhr und stellen die Server- oder Browserzeit nicht durch bloßes Öffnen um.",
+        "DCF77, MSF und JJY verwenden unterschiedliche AM-Zeitcodeformate; ALS162 wertet ein Phasen-Zeitcodeformat aus. Deshalb nicht nur eine ähnliche Frequenz, sondern den richtigen Decoder wählen. Die im Modusverzeichnis hinterlegte Basisdemodulation beachten.",
+        "Status/Impulsanzeige kann schon vor einer gültigen vollständigen Zeitmeldung erscheinen. Ein vollständiger Rahmen benötigt Beobachtungszeit; fehlende bzw. gestörte Impulse können eine Gültigkeitsprüfung verhindern."
+      ],
+      "group": "Decoder",
+      "selectors": "",
+      "document_id": "help-zusatzdecoder"
+    },
+    {
+      "id": "satellites",
+      "title": "Satelliten: Suche, Beobachtung und Karte",
+      "summary": "Bahnberechnung und Karte sind Planung; Empfang wird separat und bewusst gestartet.",
+      "body": [
+        "Satellit nach Name oder NORAD-Nummer suchen und zur Beobachtung auswählen. Suchtreffer sind nicht automatisch aktive Empfängerziele. Die Karte zeigt die aus verfügbaren Bahndaten berechnete Position und Bahn; das ist kein Nachweis eines lokal empfangenen Signals.",
+        "Satelliten-, Standort- und Gesamtansicht ändern die Kamera. Kartenzoom und zusätzliche Objektgröße sind getrennte Einstellungen. Objektkamera zurücksetzen setzt nicht den Receiver zurück. Vergangene und zukünftige Bahnen sind berechnete Spuren. Externe Bild-/Modellquellen sind von eigenen Empfangsbildern zu unterscheiden.",
+        "Für Empfang Downlink, Frequenz, Modus und passendes Profil prüfen. Ein nötiger Profilwechsel wird gesondert bestätigt. Erst eine passende bewusste Connect-/Startaktion übernimmt Empfangseinstellungen. Schließen der Hilfe löst keine dieser Aktionen aus.",
+        "Für persönliche Überflüge einen eigenen Standort setzen. Kartenstandort und Alarmstandort dürfen verschieden sein; es gibt keine automatische gemeinsame Standortübernahme. Bahndaten können altern, Onlinequellen ausfallen und Vorhersagen abweichen."
+      ],
+      "group": "Satelliten & Sonden",
+      "selectors": "#dnx-sat-window,#dnx-iss-fenster",
+      "document_id": "help-satelliten"
+    },
+    {
+      "id": "doppler",
+      "title": "Sat-Finder und Doppler-Nachführung",
+      "summary": "Nachführung kann wiederholt die Empfangsfrequenz ändern; Start/Stop sind bewusste Bedienaktionen.",
+      "body": [
+        "Ein Downlink liefert einen Frequenzvorschlag, ersetzt aber nicht die Prüfung von Empfängerprofil, Umsetzer/LO und Empfangsart. „Profil prüfen“ sucht einen passenden Bereich. Bei mehreren passenden Profilen das richtige Ziel selbst wählen.",
+        "Die Dopplerfunktion berechnet aus Satellitenbewegung und Standort einen Frequenzversatz. Manuell starten und bei Bedarf stoppen. Sie ist von der reinen Kartenanimation getrennt. Laufende Nachführung kann wiederholt abstimmen und bleibt an Rechte und Gastpausen gebunden; eine Gastpause ist keine Störung, die durch wiederholtes Starten umgangen werden soll.",
+        "„Audio / UDP“ zeigt gegebenenfalls Befehle für ein separates Empfangsprogramm. Kopieren eines Befehls führt ihn nicht aus. Lokale Programme, Netzwerkziele und deren Voraussetzungen müssen getrennt geprüft werden. Diese Hilfe startet keine Shell und überträgt keine Audiodaten."
+      ],
+      "group": "Satelliten & Sonden",
+      "selectors": "#dnx-sat-finder,#dnx-sat-radio",
+      "document_id": "help-satelliten"
+    },
+    {
+      "id": "weather-sat",
+      "title": "Wettersatelliten und Empfangsbilder",
+      "summary": "Überflughinweise, Onlinebilder und eigene empfangene Bilder sind getrennte Datenquellen.",
+      "body": [
+        "Satellit und Mindesthöhe für die Überflugplanung wählen. Neue Bahndaten verbessern die Grundlage der Berechnung, garantieren aber keinen Empfang. Im eingebauten Wetterempfangs-Guide aufgeführte Betriebs-/Stilllegungshinweise beachten und bei Bedarf die verlinkten offiziellen Statusquellen prüfen.",
+        "Meteor LRPT 72 k und 80 k sind unterschiedliche Decoderkonfigurationen; Elektro-L LRIT benötigt seinen eigenen Signalweg. Die Frequenz, Bandbreite und verfügbare Hardware müssen zur Übertragung passen. Das Öffnen einer 3 D-Karte stellt diese Voraussetzungen nicht her.",
+        "Archiv-/Onlinebilder, NASA-/Kartenebenen und lokal gespeicherte eigene Decoderbilder sind ausdrücklich getrennt zu betrachten. „Eigene Bilder aktualisieren“ liest vorhandene Ergebnisse neu ein; es empfängt nicht rückwirkend eine verpasste Übertragung."
+      ],
+      "group": "Satelliten & Sonden",
+      "selectors": "#dnx-weather-guide,#dnx-sat-weather",
+      "document_id": "help-satelliten"
+    },
+    {
+      "id": "sondes",
+      "title": "Wettersonden: Bookmarks, Typ und Profil",
+      "summary": "Vorhandenen Bookmark auswählen, Frequenz/Decodertyp prüfen, dann ausdrücklich anwenden.",
+      "body": [
+        "Die Sondenansicht verwendet vorhandene Bookmarks mit konkreter Frequenz und Sondentyp. Bei mehreren passenden Einträgen selbst auswählen; keine vermutete Standardfrequenz übernehmen. Die ursprünglichen Bookmarkdaten bleiben dabei unverändert.",
+        "Frequenz und Decodertyp sind zunächst ein Entwurf. „Apply/Anwenden“ bzw. die vorgesehene Startaktion übernimmt den geprüften Empfang. Liegt das Ziel außerhalb des aktuellen Profils, wird ein passendes freigegebenes Profil gesucht und der notwendige Wechsel gesondert bestätigt. Abbrechen lässt die bisherige Empfangsauswahl bestehen.",
+        "Ein passender Bookmarkmarker wird hervorgehoben. Eine Frequenz-/Bookmarkzuordnung ist keine Position. Auf der Karte erscheinen nur verfügbare tatsächlich gemeldete Positionsdaten; fehlende Koordinaten werden nicht erfunden.",
+        "Automatische Aktualisierung lädt neue Meldungen, nicht ungefragt neue Frequenzentwürfe. Folgen und „alle Ziele einpassen“ sind Kartenaktionen. CSV/GPX exportieren vorhandene Daten und unterliegen den Downloadrechten. Eigener Kartenstandort und Alarmstandort bleiben getrennt."
+      ],
+      "group": "Satelliten & Sonden",
+      "selectors": "#dnx-balloon-window",
+      "document_id": "help-sonden"
+    },
+    {
+      "id": "maps",
+      "title": "Karten: 2D, 3D und Anbieter",
+      "summary": "Kartenquelle, Gelände und persönliche Schlüssel sind getrennte Optionen.",
+      "body": [
+        "2 D/3 D ändert die Kartendarstellung der jeweiligen eingebauten Karte. Kartenquelle wählt die Bild-/Kachelbasis; 3 D-Gelände bestimmt die Höhenoberfläche. Ein Ellipsoid ist ein glatter Erdkörper, kein detailliertes Höhenmodell. Das wissenschaftliche Globus-/Magnetfeldmodell ist nicht einfach eine austauschbare Straßenkarte.",
+        "Freie Standardkarten benötigen keinen persönlichen Schlüssel. Cesium ion, MapTiler, Esri oder andere angebotene Dienste können Token, eigene Freigaben und Kontingente verlangen. Nur den zum Anbieter passenden Schlüssel eintragen; dessen Bedingungen und Beschränkungen gelten zusätzlich. Ohne Schlüssel gegebenenfalls zur freien Standardkarte zurückkehren.",
+        "Schlüssel und Anbieterauswahl sind persönlich für den Browser vorgesehen. Ein im Browser gespeicherter Schlüssel ist kein serverseitiges Geheimnis; keine unnötig weit berechtigten Tokens verwenden und vor gemeinsam genutzten Browsern aufpassen. Schlüssel nicht in Beschreibungen, Screenshots oder Projekt-Uploads veröffentlichen.",
+        "WebGL, Internet, Anbieterfreigaben und CORS können 3 D-Bilder oder Gelände verhindern. Eine eingetragene Zeichenfolge beweist keine erfolgreiche Anbieterfreischaltung. Quellenangaben bleiben sichtbar. Kartenbewegungen stimmen den Receiver nicht ab, sofern nicht ausdrücklich eine Empfangsaktion ausgelöst wird."
+      ],
+      "group": "Karten & Standort",
+      "selectors": ".dnx-map-sources,#dnx-ms-settings,#openwebrx-map,#dnx-sat-map,#dnx-balloon-map",
+      "document_id": "help-karten"
+    },
+    {
+      "id": "location",
+      "title": "Mein Standort: Ort oder PLZ reichen",
+      "summary": "Standort je Browser und Werkzeug setzen; keine automatische Übernahme zwischen Karte und Alarm.",
+      "body": [
+        "Ort oder Postleitzahl eingeben, suchen und ein passendes Ergebnis bewusst auswählen. Bei gleichen Ortsnamen Land/Region prüfen. Die Suche benötigt gegebenenfalls einen externen Geocodingdienst. Optional sind Locator oder Koordinaten möglich; Breite und Länge nicht vertauschen.",
+        "Die Browserposition benötigt eine Browserfreigabe und meist eine sichere HTTPS-Umgebung. Auf einfachem HTTP kann diese Funktion gesperrt sein; die Ort-/PLZ-Suche bleibt eine Alternative. Die Hilfe löst keine Standortfreigabe aus.",
+        "Ein Kartenstandort und ein Alarmstandort können absichtlich verschieden sein. Sie werden nicht pauschal auf das Anlagen-QTH gesetzt und nicht automatisch zwischen Werkzeugen synchronisiert. Bei Umkreis-/Überflugalarmen den dort tatsächlich gespeicherten Standort prüfen."
+      ],
+      "group": "Karten & Standort",
+      "selectors": ".dnx-place-search,.dnx-place-expert,#dnx-balloon-qth",
+      "document_id": "help-sonden"
+    },
+    {
+      "id": "airmarine",
+      "title": "AIS / ADS-B: Karte und Empfang",
+      "summary": "Schiffs- und Flugzeugansicht sind nicht dasselbe wie aktiver Funkempfang.",
+      "body": [
+        "AIS zeigt verfügbare Schiffsmeldungen, ADS-B verfügbare Luftfahrzeugmeldungen. Karte öffnen und Empfang starten sind getrennte Aktionen. Für eigenen Empfang sind passendes Profil, Decoder und geeignete Signale notwendig; eine 2 D-/3 D-Darstellung allein schaltet keine Antenne um.",
+        "Ansichtsrecht und Bedienrecht sind getrennt. Wer ansehen darf, darf nicht automatisch Quelle, Kartenparameter oder Empfang steuern. Einen vorgeschlagenen Profilwechsel erst nach Prüfung bestätigen.",
+        "Position, Alter/Zeitstempel, Herkunft und Auswahl eines Ziels beachten. Nicht jedes Ziel ist ständig sichtbar; alte Meldungen sind keine aktuelle Positionsgarantie. Externe bzw. eingebettete Dienste haben ihre eigene Verfügbarkeit und Hilfe."
+      ],
+      "group": "Karten & Standort",
+      "selectors": "#dnx-airmarine-window,#dnx-airmarine-panel,#openwebrx-panel-adsb-message",
+      "document_id": "help-karten"
+    },
+    {
+      "id": "weather",
+      "title": "Wetter 2D/3D und CheckWX",
+      "summary": "Wetter- und Flugwetterdaten sind externe Informationen, keine Funkempfangsnachweise.",
+      "body": [
+        "Wetteransicht und Kartenquelle nach Bedarf wählen. Persönliche API-Keys gelten nur für die jeweilige Anbieteranbindung; freie Karten sind davon getrennt. Ein Wetterlayer benötigt unter Umständen Internet und eine freigegebene Quelle.",
+        "CheckWX wird manuell mit einer ICAO-Kennung abgefragt. METAR beschreibt gemeldetes Flugwetter, TAF eine Vorhersage. Verfügbarkeit, Abrufzeit und Meldungszeit prüfen; fehlende Daten nicht als gutes Wetter interpretieren. Ein API-Key allein garantiert keinen erfolgreichen Zugriff oder Browser-CORS.",
+        "Die Darstellung ist eine Hobby-/Informationshilfe und keine verbindliche Grundlage für flugbetriebliche oder andere sicherheitskritische Entscheidungen."
+      ],
+      "group": "Karten & Standort",
+      "selectors": "#dnx-weather-window,#dnx-weather-panel",
+      "document_id": "help-karten"
+    },
+    {
+      "id": "alarms",
+      "title": "Alarme und Sprachausgabe",
+      "summary": "Ereignisalarme, Sprachansagen und Sprachbefehle getrennt einschalten.",
+      "body": [
+        "Die lokalen Schalter im Decoder-/Kartenfenster betreffen den jeweiligen Ereignisbereich. Ereignisalarme, Sprachausgabe und Sprachbefehle sind getrennte Optionen. Ein hörbarer Test bestätigt den Browserton, nicht den Empfang eines realen Ereignisses.",
+        "Überflug-Vorwarnungen beruhen auf berechneten Sichtfenstern. Tatsächlich empfangene Meldungen sind ein anderer Ereignistyp. Beides getrennt auswählen; eine Vorwarnung darf nicht als erfolgreiche Decodierung verstanden werden. Umkreis-, Ausbleibe- und besondere Kennzeichenereignisse benötigen passende echte Daten.",
+        "Für ortsabhängige Alarme den persönlichen Alarmstandort einstellen; Kartenstandorte werden nicht automatisch übernommen. Radius, Mindesthöhe/Elevation und Vorwarnzeit sinnvoll wählen. Browser-Stummschaltung, Audiofreigaben und Hintergrunddrosselung können Ansagen beeinflussen."
+      ],
+      "group": "Alarme & Sprache",
+      "selectors": ".dnx-event-controls",
+      "document_id": "help-sprache"
+    },
+    {
+      "id": "voice",
+      "title": "Sprachbefehle: vorbereiten und bestätigen",
+      "summary": "Mikrofon erst nach Zustimmung starten; Empfangsänderungen erst nach sichtbarer Klickbestätigung.",
+      "body": [
+        "Sprachausgabe liest Meldungen vor. Sprachbefehle verwenden eine Spracherkennung und sind davon unabhängig. Vor Mikrofonstart den Datenschutzhinweis lesen: je nach Browser kann Audio an einen externen Sprachdienst übertragen werden. Keine vertraulichen Inhalte diktieren.",
+        "Die Erkennung kann HTTPS, Mikrofonfreigabe und einen unterstützten Browser benötigen. Unter HTTP ist sie häufig gesperrt. Ein Textbefehl lässt sich alternativ über das dafür angebotene Feld prüfen/vorbereiten.",
+        "Ein Empfangsbefehl soll zunächst eine sichtbare Vorschau erzeugen. Erst ein bewusster Klick auf die Bestätigung darf Frequenz, Modus oder Profil übernehmen. Auch dann gelten Rechte und Gastpausen. Ein Hilfeaufruf, Testton oder gesprochenes Wort allein erteilt keine Freigabe."
+      ],
+      "group": "Alarme & Sprache",
+      "selectors": "",
+      "document_id": "help-sprache"
+    },
+    {
+      "id": "waterfall",
+      "title": "Wasserfall, Spektrum und Pegel",
+      "summary": "Kontrast/Range/Offset verändern die Darstellung, nicht die reale Empfangsempfindlichkeit.",
+      "body": [
+        "Das Spektrum zeigt die Verteilung über die Frequenz, der Wasserfall zusätzlich den zeitlichen Verlauf. Contrast verändert den Farbkontrast. Range/Offset verändern die dargestellten Pegelgrenzen. Eine hellere Darstellung ist kein höherer tatsächlicher Signalpegel.",
+        "Automatik passt die Darstellung an. Manuelle Werte können profilbezogen gemerkt werden; die zugehörige Speichern-/Pin-Aktion ist bewusst zu betätigen. Reset setzt die zugehörigen Darstellungsregler zurück, nicht pauschal alle Receiverdaten.",
+        "FFT-Geschwindigkeit legt die Aktualisierung fest. Hohe Werte beanspruchen Browser und Server stärker. Glättung/Averaging vermindern optisches Rauschen, können kurze Signale aber verschmieren. Anzahl und Art der Mittelung unterscheiden sich von der Frequenzauflösung.",
+        "Gelbe Mauslinie ist Orientierung, grüne Linie die gewählte Abstimmung. Klick-/Mausradaktionen auf Skala oder Frequenzanzeige können echte Abstimmung sein; die Anzeige allein dagegen nicht."
+      ],
+      "group": "Anzeige & Fenster",
+      "selectors": "#dnx-wfpro-panel,#dnx-fps-win,#openwebrx-spectrum-canvas,#openwebrx-scale-canvas,#openwebrx-bandplan-canvas",
+      "document_id": "help-anzeige"
+    },
+    {
+      "id": "waterfall3d",
+      "title": "3D-Wasserfall und CUBE",
+      "summary": "2 D, 3 D, beide und CUBE stellen dieselben verfügbaren Spektraldaten unterschiedlich dar.",
+      "body": [
+        "STD zeigt die klassische Ansicht; 3 D die räumliche Darstellung; BEIDE kombiniert beide. CUBE/Gebirge bietet alternative räumliche Ansichten. Das ist keine zusätzliche RF-Quelle und keine Aufzeichnung des vollständigen IQ-Signals.",
+        "Stil, Palette, Hintergrund, Höhe, Sichtwinkel, Zeilen/Tiefe und Auflösung beeinflussen die Darstellung und GPU-Last. Viele Zeilen, feine Auflösung und hohe Bildrate sind auf schwächeren Geräten teurer. Averaging und N verändern die Zusammenfassung der verfügbaren FFT-Zeilen.",
+        "Pause friert die betreffende Ansicht ein, nicht zwingend den Audioempfang. Ansichtsreset setzt die Kamera/Darstellung zurück. Bild speichern exportiert eine Grafik, keine nachträglich abstimmbare Empfangsaufzeichnung. Downloadrechte bleiben maßgeblich."
+      ],
+      "group": "Anzeige & Fenster",
+      "selectors": "#dnx3d-toolbar,#dnx-cube-view,#dnx-cube-drawer",
+      "document_id": "help-anzeige"
+    },
+    {
+      "id": "fft-tools",
+      "title": "FFT-Werkzeuge und Zeitachse",
+      "summary": "Verlauf, Messcursor und Signalerkennung beziehen sich auf verfügbare Spektraldaten.",
+      "body": [
+        "RF History, Messcursor, Signal Detector und Band Scope helfen beim Untersuchen der aktuellen Spektraldaten. Ein Cursorwert hängt von Skala, Quelle und vorhandener Kalibrierung ab; die Anzeige ist kein Ersatz für ein kalibriertes Messgerät.",
+        "Eine Signal-/Schwellenerkennung markiert passende Pegelbedingungen, beweist aber keine bestimmte Modulationsart oder Stationsidentität. History und Zeitachse zeigen vorhandene vergangene Daten; sie sind keine beliebig lange vollständige IQ-Aufnahme.",
+        "Zur Live-Ansicht zurückkehren, bevor du aktuelle Ereignisse beurteilst. Eine zurückgescrollte Anzeige kann ältere Signale zeigen. Eine zugehörige Empfangs-/Messaktion nur bewusst starten; Hilfe und Ansichtswechsel lösen keine Messfahrt aus."
+      ],
+      "group": "Anzeige & Fenster",
+      "selectors": "#dnx-fft-tools-window,#dnx-navigation-window",
+      "document_id": "help-anzeige"
+    },
+    {
+      "id": "viewport",
+      "title": "Viewport: virtuelle Arbeitsfläche",
+      "summary": "FIT oder feste Formate; Größenwechsel nach Erstaktivierung ohne Receiver-Neuladen.",
+      "body": [
+        "FIT folgt dem verfügbaren Browserbereich. Feste Formate stellen eine echte virtuelle Arbeitsfläche bereit, etwa 1920×1080 oder 2560×1440. Bei kleinerem sichtbaren Browserbereich stehen Scrollleisten zur Verfügung. Das ändert die Arbeitsfläche, nicht die Bildschirmauflösung des Betriebssystems.",
+        "Beim ersten Aktivieren eines festen Arbeitsbereichs kann die Receiveransicht einmal neu verbunden werden. Weitere Format-/Größenwechsel erfolgen im vorhandenen Arbeitsbereich. FIT kehrt zur verfügbaren Fenstergröße zurück. Auswahl ist browserbezogen.",
+        "Rechtsklick außerhalb nativer Eingabefelder öffnet das Viewportmenü. In Eingabefeldern bleiben normale Browseraktionen erhalten; Shift ermöglicht die vorgesehene alternative Kontextmenübedienung. Zum Schließen den dafür angebotenen Schließen-/Menüknopf verwenden. Browserzoom ist eine andere Funktion."
+      ],
+      "group": "Anzeige & Fenster",
+      "selectors": "#dnx-viewport-menu,#dnx-viewport-bar,#dnx-viewport-button",
+      "document_id": "help-viewport"
+    },
+    {
+      "id": "windows",
+      "title": "Fenster, Docking und Simulationen",
+      "summary": "Fenstertitel verschieben, Minimieren und Schließen sind getrennte Bedienungen.",
+      "body": [
+        "Fenster am dafür vorgesehenen Titel ziehen. Minimieren klappt ein Fenster zusammen; Schließen verbirgt seine Ansicht nach den jeweiligen Werkzeugregeln. Zusatzdecoder werden beim Neuladen wieder neben dem Receiver gezeigt. Ein geschlossenes Ausgabefenster ist nicht automatisch ein gestoppter Decoder.",
+        "Receiver und Pegel bleiben nach der vorgesehenen Anordnung nebeneinander; Zusatzdecoder daneben, bei Platzmangel mit Ausweichposition. Ein Hilfe-Knopf ist kein Ziehgriff und darf keine Fensterbewegung starten.",
+        "Funkgeräte-Oberflächen sind Simulationen/alternative Bedienoberflächen. Sie können reale Receiverbedienung auslösen, sind aber keine Aussage über tatsächlich vorhandene gleichnamige Hardware oder Herstellerfreigaben. Aus-/Einblenden eines Geräts und dessen Abstimmknöpfe unterscheiden."
+      ],
+      "group": "Anzeige & Fenster",
+      "selectors": "",
+      "document_id": "help-viewport"
+    },
+    {
+      "id": "styler",
+      "title": "Styler: Aussehen und lokale Optionen",
+      "summary": "Farben, Sichtbarkeit und Darstellung von echten Empfangseinstellungen unterscheiden.",
+      "body": [
+        "Der Styler bündelt optische Einstellungen, Werkzeug-Sichtbarkeit und Ansichtsoptionen. Farben, Deckkraft, Schrift, Rahmen und Paletten sind Darstellungseinstellungen. Eine Änderung an einer Farbe verbessert nicht automatisch den Empfang.",
+        "Einige Werte werden nur im Browser gespeichert; ausdrücklich bezeichnete gemeinsame/Standard-Einstellungen können weiterreichend sein und benötigen entsprechende Rechte. Vor Reset, Teilen oder Senden von Standards den Geltungsbereich des betreffenden Knopfs prüfen. Diese Hilfe setzt keine geteilten Standards.",
+        "Verborgene Werkzeuge können über ihre Sichtbarkeitsschalter wieder angezeigt werden. Der Zusatzdecoder-Start ist absichtlich sessionbezogen: nach Neuladen wieder sichtbar. Die Hilfe ergänzt vorhandene Schalter und ändert weder ihre Vorgaben noch Rollenrechte."
+      ],
+      "group": "Anzeige & Fenster",
+      "selectors": "#dnx-styler-ui",
+      "document_id": "help-anzeige"
+    },
+    {
+      "id": "audio",
+      "title": "Audio, Filter, EQ und FX",
+      "summary": "Lautstärke, Rauschsperre, Audiofilter und Effekttöne sind verschiedene Funktionen.",
+      "body": [
+        "Lautstärke regelt die Wiedergabe. Squelch/Rauschsperre unterdrückt Audio unter einer Schwelle. Noise Reduction und Audiofilter bearbeiten das Audiosignal; zu aggressive Einstellungen können Sprache und Datensignale verschlechtern.",
+        "Der 10-Band-EQ hebt oder senkt bestimmte Audiofrequenzbereiche. Das ist keine RF-Verstärkung. Animationen/Graphen sind Anzeigen. Presets sind ein Ausgangspunkt; eine neutrale Einstellung ist für Vergleiche hilfreich.",
+        "FX/Pip und Besuchertöne sind zusätzliche Benachrichtigungen. Test spielt einen lokalen Test ab und belegt keinen RF-Empfang. Browser-Audiofreigabe und Stummschaltung beachten. Aufnahme/Export benötigt die entsprechenden Rechte und ist von reiner Wiedergabe getrennt."
+      ],
+      "group": "Audio",
+      "selectors": "#dnx-eq-panel,#dnx-fx-box-inline,#plugin-window-audio_filter",
+      "document_id": "help-audio-messung"
+    },
+    {
+      "id": "rf",
+      "title": "HF-Gain, ADC und QRM",
+      "summary": "Echte Verstärkungs- und Messaktionen können gemeinsam genutzte Empfangseinstellungen beeinflussen.",
+      "body": [
+        "HF-Gain/Abschwächung beeinflusst die Hardware bzw. deren Empfangskette und ist nicht dasselbe wie Lautstärke oder Wasserfallkontrast. Zu viel Verstärkung kann übersteuern; weniger Pegel kann bei Überlastung das Ergebnis verbessern. AGC und manueller Wert sind unterschiedliche Betriebsweisen.",
+        "ADC-Pegel zeigt die Aussteuerung relativ zum digitalen Vollbereich. Hohe Anzeige allein ist kein guter Empfang; Übersteuerung vermeiden. Messwerte hängen vom Profil und dessen Signalweg ab.",
+        "QRM-Durchlauf und Antennen-/Profilmessungen können Empfangseinstellungen ändern. Starten, Mithören und Stoppen sind echte Bedienaktionen und nicht mit einer reinen Diagrammansicht zu verwechseln. Vor einem Durchlauf Wirkung und aktuelle Mitbenutzer beachten; Hilfe startet keine Messung."
+      ],
+      "group": "Messungen",
+      "selectors": "#dnx-rf-gain-win,#dnx-qrm-fenster,#dnx-adc-fenster",
+      "document_id": "help-audio-messung"
+    },
+    {
+      "id": "solar",
+      "title": "Sonne und wissenschaftlicher Globus",
+      "summary": "Modelle und externe Messdaten helfen bei der Einordnung, garantieren aber keine Bandöffnung.",
+      "body": [
+        "Solar-/Bandöffnungsanzeigen und Magnetfeldmodelle verwenden externe Daten und vereinfachte Darstellungen. Aktualität und Quelle beachten. Eine Modellkurve oder Kp-/Solaranzeige ist keine Garantie für eine konkrete Funkverbindung am eigenen Standort.",
+        "Kamera, Feldlinien, Animation und Werte ändern die wissenschaftliche Ansicht. Sie schalten kein Empfangsprofil um. Das wissenschaftliche Globusmodell bleibt von normalen Straßen-/Satellitenkarten und deren Anbieterauswahl getrennt.",
+        "Ein eigener Standort kann für lokale Einordnung nötig sein; er wird nicht automatisch zum Alarmstandort anderer Werkzeuge. Verbindliche Weltraumwetter-/Sicherheitsinformationen bei den zuständigen Diensten prüfen."
+      ],
+      "group": "Messungen",
+      "selectors": "#dnx-geomagnet-fenster",
+      "document_id": "help-audio-messung"
+    },
+    {
+      "id": "dab",
+      "title": "DAB und digitale Rundfunkprogramme",
+      "summary": "Block/Profil, tatsächlich erkannte Dienste und Audioauswahl unterscheiden.",
+      "body": [
+        "Für DAB einen passenden Band-III-Block und ein geeignetes Profil verwenden. Die DAB-Hilfe/-Ansicht zeigt Block- und Programminformationen; eine Programmliste benötigt einen erfolgreich erkannten Multiplex. HDR/DRM haben eigene Empfangsmodi.",
+        "DAB-Blockwahl kann einen Profil-/Frequenzwechsel bedeuten; Programmwahl wählt dagegen einen Dienst aus den verfügbaren Decoderinformationen. Keine Liste ist nicht automatisch ein Fehler der Hilfe: Signal, Profilbereich und Signalqualität prüfen.",
+        "Der DAB-Toolschalter zeigt die Ansicht. Das bloße Einblenden ist von einer ausdrücklich vorgesehenen Block-/Empfangsaktion getrennt. Rechte und Gastpausen bleiben bestehen."
+      ],
+      "group": "Decoder",
+      "selectors": "#dnx-dab-window,#openwebrx-panel-metadata-dab",
+      "document_id": "help-weitere"
+    },
+    {
+      "id": "dx",
+      "title": "DX-Cluster und FT8-Beobachtung",
+      "summary": "Gemeldete Spots und Rufzeichen sind Hinweise, keine Empfangsgarantie.",
+      "body": [
+        "DX-Cluster-Spots sind Meldungen Dritter. Sichtbarer-Bereich-Filter begrenzt die Anzeige, Wasserfall-Overlay legt die Hinweise über die Darstellung. Aktualisieren holt verfügbare Meldungen neu. Alter, Quelle und Frequenz prüfen.",
+        "Ein Klick auf eine Abstimm-/Bookmarkaktion kann Frequenz und Empfangsart ändern; das reine Ansehen oder Filtern eines Spots nicht. Ein Spot beweist nicht, dass die Station am eigenen Empfänger gerade hörbar ist.",
+        "FT8-Beobachtung verwendet die verfügbaren Decodier-/Rufzeichendaten. Kartenpositionen und Rufzeichenmetadaten können unvollständig oder zeitversetzt sein. Die Anzeige ersetzt keinen eigenen vollständigen Empfangsnachweis."
+      ],
+      "group": "Weitere Werkzeuge",
+      "selectors": "#plugin-window-dxcluster,#dnx-ft8-window",
+      "document_id": "help-weitere"
+    },
+    {
+      "id": "remote",
+      "title": "Remote VIEW, Foto und noVNC",
+      "summary": "Fremde Fernansichten haben eigene Zugänge und sind nicht durch den Receiver automatisch autorisiert.",
+      "body": [
+        "Foto-/noVNC-Umschalter und Remote VIEW öffnen bzw. zeigen eingebettete Ansichten. Eine Receiver-Rollenfreigabe ersetzt nicht die Authentifizierung eines externen VNC-Servers. Zugangsdaten nur in der dafür vorgesehenen vertrauenswürdigen Fernanwendung eingeben.",
+        "Innerhalb fremder, durch Browsergrenzen getrennter Frames gelten deren eigene Bedienelemente und Hilfen. Diese Maushilfe kann die umgebenden Receiver-Schalter erklären, aber nicht beliebige fremde Webseiten verändern.",
+        "Einblenden/Verbinden einer Fernansicht kann Netzwerkverkehr auslösen. Fernbedienaktionen darin sind von reinem Ansehen getrennt und können echte Auswirkungen am entfernten System haben."
+      ],
+      "group": "Weitere Werkzeuge",
+      "selectors": "#dnx-photo-row,#dnx-remote-view,#dnx-vnc-controls",
+      "document_id": "help-weitere"
+    },
+    {
+      "id": "projects",
+      "title": "Projekte / Downloads: Anleitungen und Rechte",
+      "summary": "Neue Dokumentation ergänzt den eingebauten Stand; alte Softwarepakete werden dadurch nicht heimlich aktualisiert.",
+      "body": [
+        "Der Projektbereich bietet veröffentlichte Einträge mit Beschreibung, Version, Datei und Prüfsumme. „Details“ zeigt die Beschreibung; „Download“ lädt die konkrete veröffentlichte Datei. Suchfeld und Kategorie helfen beim Finden. Für aktuelle Bedienhilfen nach „Anleitung“ oder „PC111“ suchen.",
+        "Neue Anleitungs-Einträge beschreiben die aktuelle PC111-Bedienung. Sie sind ausdrücklich Dokumentation, keine installierbaren Programme. Ein aktualisierter Beschreibungstext macht ein älteres Softwarearchiv nicht zu einer neuen Programmversion. Versionsnummer, Dateiname und Paketinhalt bleiben daher getrennt gekennzeichnet.",
+        "Ansehen und Herunterladen haben eigene Receiver-Rollenrechte. Ein separates Projektkonto erteilt keine Receiver-Downloadfreigabe. Hochladen/Verwalten benötigt zusätzlich die dafür vorgesehenen Rechte und gegebenenfalls das Projektkonto. Die Hilfe umgeht keine Download-Sperre.",
+        "Vor Installation fremder Pakete Herkunft, Inhalt, Abhängigkeiten und Sicherung prüfen. Mit dieser Dokumentation wird nichts automatisch installiert oder ausgeführt. Keine privaten Tokens, Passwörter oder Standortdaten in Uploads übernehmen."
+      ],
+      "group": "Konten & Rechte",
+      "selectors": "#dnx-project-manager-button",
+      "document_id": "help-gast-rechte"
+    },
+    {
+      "id": "troubleshooting",
+      "title": "Wenn etwas nicht funktioniert",
+      "summary": "Zuerst Signal, Profil, Rechte, Wartezeit und Browservoraussetzungen getrennt prüfen.",
+      "body": [
+        "Kein Audio: Wiedergabestart, Browser-Audiofreigabe, Lautstärke, Squelch und Empfangsart prüfen. Keine Decodierung: tatsächliches Signal, exakte Frequenz, Formatvariante, Bandbreite und Beobachtungszeit prüfen. Nicht wahllos zwischen Profilen springen.",
+        "Bedienung gesperrt: Rollenrecht, Profilfreigabe, Anmeldung und sichtbare Gastrestzeit prüfen. Die Hilfeseite kann keine Berechtigung vergeben. Registriert aber weiter eingeschränkt: aktives Konto und korrekte Anmeldung prüfen; Freischaltung kann erforderlich sein.",
+        "Karte leer: Internet, freie Standardkarte, WebGL und persönliche Anbieterfreigabe prüfen. Mikrofon/Browserposition fehlen: sichere Verbindung und Browserfreigaben prüfen; Ort/PLZ bzw. Textbefehl als Alternative nutzen. Providerfehler beweisen keinen Defekt des Receivers.",
+        "Ein Hilfe-/Anzeigefenster lässt sich schließen, ohne einen Profilwechsel auszuführen. Bei festem Viewport gegebenenfalls scrollen oder FIT wählen. Keine geheimen Schlüssel und keine privaten Empfangsinhalte in öffentliche Fehlerberichte kopieren."
+      ],
+      "group": "Grundlagen",
+      "selectors": "",
+      "document_id": "help-weitere"
+    },
+    {
+      "id": "mode-nfm",
+      "title": "FM",
+      "summary": "Schmalband-FM für passende FM-Signale; nicht mit breitbandigem UKW-Rundfunk verwechseln.",
+      "body": [
+        "Schmalband-FM für passende FM-Signale; nicht mit breitbandigem UKW-Rundfunk verwechseln.",
+        "Basis laut installiertem Modusverzeichnis: native Empfangsart.",
+        "Im passenden Empfangsprofil verwenden. Filter, Signalqualität und Rechte beachten.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "nfm",
+      "custom": false,
+      "selectors": "",
+      "document_id": "help-standarddecoder"
+    },
+    {
+      "id": "mode-wfm",
+      "title": "WFM",
+      "summary": "Breitband-FM für entsprechend breite FM-Signale; Profil und Bandbreite müssen passen.",
+      "body": [
+        "Breitband-FM für entsprechend breite FM-Signale; Profil und Bandbreite müssen passen.",
+        "Basis laut installiertem Modusverzeichnis: native Empfangsart.",
+        "Im passenden Empfangsprofil verwenden. Filter, Signalqualität und Rechte beachten.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "wfm",
+      "custom": false,
+      "selectors": "",
+      "document_id": "help-standarddecoder"
+    },
+    {
+      "id": "mode-am",
+      "title": "AM",
+      "summary": "Amplitudenmodulation. Träger und Seitenbänder müssen in den Empfangsfilter passen.",
+      "body": [
+        "Amplitudenmodulation. Träger und Seitenbänder müssen in den Empfangsfilter passen.",
+        "Basis laut installiertem Modusverzeichnis: native Empfangsart.",
+        "Im passenden Empfangsprofil verwenden. Filter, Signalqualität und Rechte beachten.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "am",
+      "custom": false,
+      "selectors": "",
+      "document_id": "help-standarddecoder"
+    },
+    {
+      "id": "mode-lsb",
+      "title": "LSB",
+      "summary": "Unteres Seitenband. Gegenstelle und Signalformat müssen dazu passen.",
+      "body": [
+        "Unteres Seitenband. Gegenstelle und Signalformat müssen dazu passen.",
+        "Basis laut installiertem Modusverzeichnis: native Empfangsart.",
+        "Im passenden Empfangsprofil verwenden. Filter, Signalqualität und Rechte beachten.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "lsb",
+      "custom": false,
+      "selectors": "",
+      "document_id": "help-standarddecoder"
+    },
+    {
+      "id": "mode-usb",
+      "title": "USB",
+      "summary": "Oberes Seitenband. Bei falschem Seitenband werden Sprache/Daten nicht korrekt wiedergegeben.",
+      "body": [
+        "Oberes Seitenband. Bei falschem Seitenband werden Sprache/Daten nicht korrekt wiedergegeben.",
+        "Basis laut installiertem Modusverzeichnis: native Empfangsart.",
+        "Im passenden Empfangsprofil verwenden. Filter, Signalqualität und Rechte beachten.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "usb",
+      "custom": false,
+      "selectors": "",
+      "document_id": "help-standarddecoder"
+    },
+    {
+      "id": "mode-cw",
+      "title": "CW",
+      "summary": "Schmale Morseempfangsart. Ein hörbarer Ton ist noch keine automatisch erkannte Zeichenfolge.",
+      "body": [
+        "Schmale Morseempfangsart. Ein hörbarer Ton ist noch keine automatisch erkannte Zeichenfolge.",
+        "Basis laut installiertem Modusverzeichnis: native Empfangsart.",
+        "Im passenden Empfangsprofil verwenden. Filter, Signalqualität und Rechte beachten.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "cw",
+      "custom": false,
+      "selectors": "",
+      "document_id": "help-standarddecoder"
+    },
+    {
+      "id": "mode-sam",
+      "title": "SAM",
+      "summary": "Synchrone AM-Demodulation für passende AM-Signale. Kein allgemeiner Störungsbeseitiger.",
+      "body": [
+        "Synchrone AM-Demodulation für passende AM-Signale. Kein allgemeiner Störungsbeseitiger.",
+        "Basis laut installiertem Modusverzeichnis: native Empfangsart.",
+        "Im passenden Empfangsprofil verwenden. Filter, Signalqualität und Rechte beachten.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "sam",
+      "custom": false,
+      "selectors": "",
+      "document_id": "help-standarddecoder"
+    },
+    {
+      "id": "mode-bcfm",
+      "title": "BCFM",
+      "summary": "Rundfunk-FM-Modus mit den eingebauten Zusatzinformationen, soweit sie tatsächlich decodiert werden.",
+      "body": [
+        "Rundfunk-FM-Modus mit den eingebauten Zusatzinformationen, soweit sie tatsächlich decodiert werden.",
+        "Basis laut installiertem Modusverzeichnis: native Empfangsart.",
+        "Im passenden Empfangsprofil verwenden. Filter, Signalqualität und Rechte beachten.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "bcfm",
+      "custom": false,
+      "selectors": "",
+      "document_id": "help-standarddecoder"
+    },
+    {
+      "id": "mode-iq",
+      "title": "IQ",
+      "summary": "Komplexes Basisbandsignal; Ausgabe/Verwendung hängt von der eingebauten Verarbeitung ab. Keine Zusage einer vollständigen archivierten IQ-Aufnahme.",
+      "body": [
+        "Komplexes Basisbandsignal; Ausgabe/Verwendung hängt von der eingebauten Verarbeitung ab. Keine Zusage einer vollständigen archivierten IQ-Aufnahme.",
+        "Basis laut installiertem Modusverzeichnis: native Empfangsart.",
+        "Im passenden Empfangsprofil verwenden. Filter, Signalqualität und Rechte beachten.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "iq",
+      "custom": false,
+      "selectors": "",
+      "document_id": "help-standarddecoder"
+    },
+    {
+      "id": "mode-dmr",
+      "title": "DMR",
+      "summary": "DMR: digitaler Sprach-/Funkmodus der eingebauten Auswahl. Das genaue Protokoll und gegebenenfalls Kanal-/Slotinformationen müssen zum Signal passen.",
+      "body": [
+        "DMR: digitaler Sprach-/Funkmodus der eingebauten Auswahl. Das genaue Protokoll und gegebenenfalls Kanal-/Slotinformationen müssen zum Signal passen.",
+        "Basis laut installiertem Modusverzeichnis: native Empfangsart.",
+        "Nur unterstützte unverschlüsselte Inhalte können wiedergegeben werden. Die Auswahl entschlüsselt keine verschlüsselten Inhalte; Metadaten sind nicht dasselbe wie verständliches Audio.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "dmr",
+      "custom": false,
+      "selectors": "",
+      "document_id": "help-standarddecoder"
+    },
+    {
+      "id": "mode-dstar",
+      "title": "D-Star",
+      "summary": "D-Star: digitaler Sprach-/Funkmodus der eingebauten Auswahl. Das genaue Protokoll und gegebenenfalls Kanal-/Slotinformationen müssen zum Signal passen.",
+      "body": [
+        "D-Star: digitaler Sprach-/Funkmodus der eingebauten Auswahl. Das genaue Protokoll und gegebenenfalls Kanal-/Slotinformationen müssen zum Signal passen.",
+        "Basis laut installiertem Modusverzeichnis: native Empfangsart.",
+        "Nur unterstützte unverschlüsselte Inhalte können wiedergegeben werden. Die Auswahl entschlüsselt keine verschlüsselten Inhalte; Metadaten sind nicht dasselbe wie verständliches Audio.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "dstar",
+      "custom": false,
+      "selectors": "",
+      "document_id": "help-standarddecoder"
+    },
+    {
+      "id": "mode-nxdn",
+      "title": "NXDN",
+      "summary": "NXDN: digitaler Sprach-/Funkmodus der eingebauten Auswahl. Das genaue Protokoll und gegebenenfalls Kanal-/Slotinformationen müssen zum Signal passen.",
+      "body": [
+        "NXDN: digitaler Sprach-/Funkmodus der eingebauten Auswahl. Das genaue Protokoll und gegebenenfalls Kanal-/Slotinformationen müssen zum Signal passen.",
+        "Basis laut installiertem Modusverzeichnis: native Empfangsart.",
+        "Nur unterstützte unverschlüsselte Inhalte können wiedergegeben werden. Die Auswahl entschlüsselt keine verschlüsselten Inhalte; Metadaten sind nicht dasselbe wie verständliches Audio.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "nxdn",
+      "custom": false,
+      "selectors": "",
+      "document_id": "help-standarddecoder"
+    },
+    {
+      "id": "mode-ysf",
+      "title": "YSF",
+      "summary": "YSF: digitaler Sprach-/Funkmodus der eingebauten Auswahl. Das genaue Protokoll und gegebenenfalls Kanal-/Slotinformationen müssen zum Signal passen.",
+      "body": [
+        "YSF: digitaler Sprach-/Funkmodus der eingebauten Auswahl. Das genaue Protokoll und gegebenenfalls Kanal-/Slotinformationen müssen zum Signal passen.",
+        "Basis laut installiertem Modusverzeichnis: native Empfangsart.",
+        "Nur unterstützte unverschlüsselte Inhalte können wiedergegeben werden. Die Auswahl entschlüsselt keine verschlüsselten Inhalte; Metadaten sind nicht dasselbe wie verständliches Audio.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "ysf",
+      "custom": false,
+      "selectors": "",
+      "document_id": "help-standarddecoder"
+    },
+    {
+      "id": "mode-p25",
+      "title": "P25",
+      "summary": "P25: digitaler Sprach-/Funkmodus der eingebauten Auswahl. Das genaue Protokoll und gegebenenfalls Kanal-/Slotinformationen müssen zum Signal passen.",
+      "body": [
+        "P25: digitaler Sprach-/Funkmodus der eingebauten Auswahl. Das genaue Protokoll und gegebenenfalls Kanal-/Slotinformationen müssen zum Signal passen.",
+        "Basis laut installiertem Modusverzeichnis: native Empfangsart.",
+        "Nur unterstützte unverschlüsselte Inhalte können wiedergegeben werden. Die Auswahl entschlüsselt keine verschlüsselten Inhalte; Metadaten sind nicht dasselbe wie verständliches Audio.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "p25",
+      "custom": false,
+      "selectors": "",
+      "document_id": "help-standarddecoder"
+    },
+    {
+      "id": "mode-m17",
+      "title": "M17",
+      "summary": "M17: digitaler Sprach-/Funkmodus der eingebauten Auswahl. Das genaue Protokoll und gegebenenfalls Kanal-/Slotinformationen müssen zum Signal passen.",
+      "body": [
+        "M17: digitaler Sprach-/Funkmodus der eingebauten Auswahl. Das genaue Protokoll und gegebenenfalls Kanal-/Slotinformationen müssen zum Signal passen.",
+        "Basis laut installiertem Modusverzeichnis: native Empfangsart.",
+        "Nur unterstützte unverschlüsselte Inhalte können wiedergegeben werden. Die Auswahl entschlüsselt keine verschlüsselten Inhalte; Metadaten sind nicht dasselbe wie verständliches Audio.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "m17",
+      "custom": false,
+      "selectors": "",
+      "document_id": "help-standarddecoder"
+    },
+    {
+      "id": "mode-freedv",
+      "title": "FreeDV",
+      "summary": "FreeDV: digitaler Sprach-/Funkmodus der eingebauten Auswahl. Das genaue Protokoll und gegebenenfalls Kanal-/Slotinformationen müssen zum Signal passen.",
+      "body": [
+        "FreeDV: digitaler Sprach-/Funkmodus der eingebauten Auswahl. Das genaue Protokoll und gegebenenfalls Kanal-/Slotinformationen müssen zum Signal passen.",
+        "Basis laut installiertem Modusverzeichnis: native Empfangsart.",
+        "Nur unterstützte unverschlüsselte Inhalte können wiedergegeben werden. Die Auswahl entschlüsselt keine verschlüsselten Inhalte; Metadaten sind nicht dasselbe wie verständliches Audio.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "freedv",
+      "custom": false,
+      "selectors": "",
+      "document_id": "help-standarddecoder"
+    },
+    {
+      "id": "mode-tetra",
+      "title": "TETRA",
+      "summary": "TETRA: digitaler Sprach-/Funkmodus der eingebauten Auswahl. Das genaue Protokoll und gegebenenfalls Kanal-/Slotinformationen müssen zum Signal passen.",
+      "body": [
+        "TETRA: digitaler Sprach-/Funkmodus der eingebauten Auswahl. Das genaue Protokoll und gegebenenfalls Kanal-/Slotinformationen müssen zum Signal passen.",
+        "Basis laut installiertem Modusverzeichnis: native Empfangsart.",
+        "Nur unterstützte unverschlüsselte Inhalte können wiedergegeben werden. Die Auswahl entschlüsselt keine verschlüsselten Inhalte; Metadaten sind nicht dasselbe wie verständliches Audio.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "tetra",
+      "custom": false,
+      "selectors": "",
+      "document_id": "help-standarddecoder"
+    },
+    {
+      "id": "mode-pmr",
+      "title": "PMR Digital",
+      "summary": "PMR Digital: digitaler Sprach-/Funkmodus der eingebauten Auswahl. Das genaue Protokoll und gegebenenfalls Kanal-/Slotinformationen müssen zum Signal passen.",
+      "body": [
+        "PMR Digital: digitaler Sprach-/Funkmodus der eingebauten Auswahl. Das genaue Protokoll und gegebenenfalls Kanal-/Slotinformationen müssen zum Signal passen.",
+        "Basis laut installiertem Modusverzeichnis: native Empfangsart.",
+        "Nur unterstützte unverschlüsselte Inhalte können wiedergegeben werden. Die Auswahl entschlüsselt keine verschlüsselten Inhalte; Metadaten sind nicht dasselbe wie verständliches Audio.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "pmr",
+      "custom": false,
+      "selectors": "",
+      "document_id": "help-standarddecoder"
+    },
+    {
+      "id": "mode-radel",
+      "title": "RADEL",
+      "summary": "RADEL: digitaler Sprach-/Funkmodus der eingebauten Auswahl. Das genaue Protokoll und gegebenenfalls Kanal-/Slotinformationen müssen zum Signal passen.",
+      "body": [
+        "RADEL: digitaler Sprach-/Funkmodus der eingebauten Auswahl. Das genaue Protokoll und gegebenenfalls Kanal-/Slotinformationen müssen zum Signal passen.",
+        "Basis laut installiertem Modusverzeichnis: native Empfangsart.",
+        "Nur unterstützte unverschlüsselte Inhalte können wiedergegeben werden. Die Auswahl entschlüsselt keine verschlüsselten Inhalte; Metadaten sind nicht dasselbe wie verständliches Audio.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "radel",
+      "custom": false,
+      "selectors": "",
+      "document_id": "help-standarddecoder"
+    },
+    {
+      "id": "mode-radeu",
+      "title": "RADEU",
+      "summary": "RADEU: digitaler Sprach-/Funkmodus der eingebauten Auswahl. Das genaue Protokoll und gegebenenfalls Kanal-/Slotinformationen müssen zum Signal passen.",
+      "body": [
+        "RADEU: digitaler Sprach-/Funkmodus der eingebauten Auswahl. Das genaue Protokoll und gegebenenfalls Kanal-/Slotinformationen müssen zum Signal passen.",
+        "Basis laut installiertem Modusverzeichnis: native Empfangsart.",
+        "Nur unterstützte unverschlüsselte Inhalte können wiedergegeben werden. Die Auswahl entschlüsselt keine verschlüsselten Inhalte; Metadaten sind nicht dasselbe wie verständliches Audio.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "radeu",
+      "custom": false,
+      "selectors": "",
+      "document_id": "help-standarddecoder"
+    },
+    {
+      "id": "mode-drm",
+      "title": "DRM",
+      "summary": "Digital Radio Mondiale: passendes digitales Rundfunksignal und unterstützte Verarbeitung erforderlich.",
+      "body": [
+        "Digital Radio Mondiale: passendes digitales Rundfunksignal und unterstützte Verarbeitung erforderlich.",
+        "Basis laut installiertem Modusverzeichnis: native Empfangsart.",
+        "Im passenden Empfangsprofil verwenden. Filter, Signalqualität und Rechte beachten.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "drm",
+      "custom": false,
+      "selectors": "",
+      "document_id": "help-standarddecoder"
+    },
+    {
+      "id": "mode-dab",
+      "title": "DAB",
+      "summary": "Digitaler DAB-Rundfunk. Multiplex-/Dienstauswahl erst nach tatsächlich erkanntem Signal.",
+      "body": [
+        "Digitaler DAB-Rundfunk. Multiplex-/Dienstauswahl erst nach tatsächlich erkanntem Signal.",
+        "Basis laut installiertem Modusverzeichnis: native Empfangsart.",
+        "Im passenden Empfangsprofil verwenden. Filter, Signalqualität und Rechte beachten.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "dab",
+      "custom": false,
+      "selectors": "",
+      "document_id": "help-standarddecoder"
+    },
+    {
+      "id": "mode-hdr",
+      "title": "HDR",
+      "summary": "HD-Radio-Modus der eingebauten Verarbeitung; nicht mit DAB oder DRM verwechseln.",
+      "body": [
+        "HD-Radio-Modus der eingebauten Verarbeitung; nicht mit DAB oder DRM verwechseln.",
+        "Basis laut installiertem Modusverzeichnis: native Empfangsart.",
+        "Im passenden Empfangsprofil verwenden. Filter, Signalqualität und Rechte beachten.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "hdr",
+      "custom": false,
+      "selectors": "",
+      "document_id": "help-standarddecoder"
+    },
+    {
+      "id": "mode-bpsk31",
+      "title": "BPSK31",
+      "summary": "BPSK31: phasenumgetasteter Textmodus mit der bezeichneten Symbolrate.",
+      "body": [
+        "BPSK31: phasenumgetasteter Textmodus mit der bezeichneten Symbolrate.",
+        "Basis laut installiertem Modusverzeichnis: usb.",
+        "Richtige PSK-Variante und USB-Basis wählen. Übersteuerung und zu enge Filter vermeiden.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "bpsk31",
+      "custom": false,
+      "selectors": "",
+      "document_id": "help-standarddecoder"
+    },
+    {
+      "id": "mode-bpsk63",
+      "title": "BPSK63",
+      "summary": "BPSK63: phasenumgetasteter Textmodus mit der bezeichneten Symbolrate.",
+      "body": [
+        "BPSK63: phasenumgetasteter Textmodus mit der bezeichneten Symbolrate.",
+        "Basis laut installiertem Modusverzeichnis: usb.",
+        "Richtige PSK-Variante und USB-Basis wählen. Übersteuerung und zu enge Filter vermeiden.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "bpsk63",
+      "custom": false,
+      "selectors": "",
+      "document_id": "help-standarddecoder"
+    },
+    {
+      "id": "mode-rtty170",
+      "title": "RTTY-170 (45)",
+      "summary": "RTTY-170 (45): RTTY-Variante mit der im Namen bezeichneten Kombination aus Shift/Rate wählen.",
+      "body": [
+        "RTTY-170 (45): RTTY-Variante mit der im Namen bezeichneten Kombination aus Shift/Rate wählen.",
+        "Basis laut installiertem Modusverzeichnis: usb, lsb.",
+        "Varianten sind nicht beliebig austauschbar. USB/LSB, Filter und genaue Signallage prüfen.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "rtty170",
+      "custom": false,
+      "selectors": "",
+      "document_id": "help-standarddecoder"
+    },
+    {
+      "id": "mode-rtty450",
+      "title": "RTTY-450 (50N)",
+      "summary": "RTTY-450 (50 N): RTTY-Variante mit der im Namen bezeichneten Kombination aus Shift/Rate wählen.",
+      "body": [
+        "RTTY-450 (50 N): RTTY-Variante mit der im Namen bezeichneten Kombination aus Shift/Rate wählen.",
+        "Basis laut installiertem Modusverzeichnis: usb, lsb.",
+        "Varianten sind nicht beliebig austauschbar. USB/LSB, Filter und genaue Signallage prüfen.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "rtty450",
+      "custom": false,
+      "selectors": "",
+      "document_id": "help-standarddecoder"
+    },
+    {
+      "id": "mode-rtty85",
+      "title": "RTTY-85 (50N)",
+      "summary": "RTTY-85 (50 N): RTTY-Variante mit der im Namen bezeichneten Kombination aus Shift/Rate wählen.",
+      "body": [
+        "RTTY-85 (50 N): RTTY-Variante mit der im Namen bezeichneten Kombination aus Shift/Rate wählen.",
+        "Basis laut installiertem Modusverzeichnis: usb, lsb.",
+        "Varianten sind nicht beliebig austauschbar. USB/LSB, Filter und genaue Signallage prüfen.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "rtty85",
+      "custom": false,
+      "selectors": "",
+      "document_id": "help-standarddecoder"
+    },
+    {
+      "id": "mode-sitorb",
+      "title": "SITOR-B",
+      "summary": "SITOR-B: vorgesehenes maritimes Funkdatenformat auswerten. NAVTEX, SITOR-B, HF-DSC und VHF-DSC sind zu unterscheiden.",
+      "body": [
+        "SITOR-B: vorgesehenes maritimes Funkdatenformat auswerten. NAVTEX, SITOR-B, HF-DSC und VHF-DSC sind zu unterscheiden.",
+        "Basis laut installiertem Modusverzeichnis: usb.",
+        "Passende Frequenz und Basis wählen. Meldungen nicht als vollständige oder sicherheitsverbindliche Informationsversorgung verwenden.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "sitorb",
+      "custom": false,
+      "selectors": "",
+      "document_id": "help-standarddecoder"
+    },
+    {
+      "id": "mode-navtex",
+      "title": "NAVTEX",
+      "summary": "NAVTEX: vorgesehenes maritimes Funkdatenformat auswerten. NAVTEX, SITOR-B, HF-DSC und VHF-DSC sind zu unterscheiden.",
+      "body": [
+        "NAVTEX: vorgesehenes maritimes Funkdatenformat auswerten. NAVTEX, SITOR-B, HF-DSC und VHF-DSC sind zu unterscheiden.",
+        "Basis laut installiertem Modusverzeichnis: usb.",
+        "Passende Frequenz und Basis wählen. Meldungen nicht als vollständige oder sicherheitsverbindliche Informationsversorgung verwenden.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "navtex",
+      "custom": false,
+      "selectors": "",
+      "document_id": "help-standarddecoder"
+    },
+    {
+      "id": "mode-dsc",
+      "title": "DSC",
+      "summary": "DSC: vorgesehenes maritimes Funkdatenformat auswerten. NAVTEX, SITOR-B, HF-DSC und VHF-DSC sind zu unterscheiden.",
+      "body": [
+        "DSC: vorgesehenes maritimes Funkdatenformat auswerten. NAVTEX, SITOR-B, HF-DSC und VHF-DSC sind zu unterscheiden.",
+        "Basis laut installiertem Modusverzeichnis: usb.",
+        "Passende Frequenz und Basis wählen. Meldungen nicht als vollständige oder sicherheitsverbindliche Informationsversorgung verwenden.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "dsc",
+      "custom": false,
+      "selectors": "",
+      "document_id": "help-standarddecoder"
+    },
+    {
+      "id": "mode-vhf-dsc",
+      "title": "VHF-DSC Kanal 70 · 1200 Bd",
+      "summary": "VHF-DSC Kanal70: das maritime digitale Selektivrufformat auswerten. Nicht mit dem separaten HF-DSC-Modus verwechseln.",
+      "body": [
+        "VHF-DSC Kanal70: das maritime digitale Selektivrufformat auswerten. Nicht mit dem separaten HF-DSC-Modus verwechseln.",
+        "Basis laut installiertem Modusverzeichnis: interner direkter Signalweg.",
+        "Auswahl im Zusatzdecoderfenster, danach bewusst Öffnen. Keine automatische Profil- oder Frequenzsuche.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "vhf-dsc",
+      "custom": true,
+      "selectors": "",
+      "document_id": "help-zusatzdecoder"
+    },
+    {
+      "id": "mode-ft8",
+      "title": "FT8",
+      "summary": "FT8: digitaler Amateurfunkmodus mit zeit-/rahmenabhängiger Auswertung. Richtigen Modus und ausreichende Beobachtungszeit wählen.",
+      "body": [
+        "FT8: digitaler Amateurfunkmodus mit zeit-/rahmenabhängiger Auswertung. Richtigen Modus und ausreichende Beobachtungszeit wählen.",
+        "Basis laut installiertem Modusverzeichnis: usb.",
+        "Frequenzlage, USB-Basis und Empfangsqualität prüfen. Ausbleibende Decodierung beweist weder Bandruhe noch einen Defekt.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "ft8",
+      "custom": false,
+      "selectors": "",
+      "document_id": "help-standarddecoder"
+    },
+    {
+      "id": "mode-ft4",
+      "title": "FT4",
+      "summary": "FT4: digitaler Amateurfunkmodus mit zeit-/rahmenabhängiger Auswertung. Richtigen Modus und ausreichende Beobachtungszeit wählen.",
+      "body": [
+        "FT4: digitaler Amateurfunkmodus mit zeit-/rahmenabhängiger Auswertung. Richtigen Modus und ausreichende Beobachtungszeit wählen.",
+        "Basis laut installiertem Modusverzeichnis: usb.",
+        "Frequenzlage, USB-Basis und Empfangsqualität prüfen. Ausbleibende Decodierung beweist weder Bandruhe noch einen Defekt.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "ft4",
+      "custom": false,
+      "selectors": "",
+      "document_id": "help-standarddecoder"
+    },
+    {
+      "id": "mode-jt65",
+      "title": "JT65",
+      "summary": "JT65: digitaler Amateurfunkmodus mit zeit-/rahmenabhängiger Auswertung. Richtigen Modus und ausreichende Beobachtungszeit wählen.",
+      "body": [
+        "JT65: digitaler Amateurfunkmodus mit zeit-/rahmenabhängiger Auswertung. Richtigen Modus und ausreichende Beobachtungszeit wählen.",
+        "Basis laut installiertem Modusverzeichnis: usb.",
+        "Frequenzlage, USB-Basis und Empfangsqualität prüfen. Ausbleibende Decodierung beweist weder Bandruhe noch einen Defekt.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "jt65",
+      "custom": false,
+      "selectors": "",
+      "document_id": "help-standarddecoder"
+    },
+    {
+      "id": "mode-jt9",
+      "title": "JT9",
+      "summary": "JT9: digitaler Amateurfunkmodus mit zeit-/rahmenabhängiger Auswertung. Richtigen Modus und ausreichende Beobachtungszeit wählen.",
+      "body": [
+        "JT9: digitaler Amateurfunkmodus mit zeit-/rahmenabhängiger Auswertung. Richtigen Modus und ausreichende Beobachtungszeit wählen.",
+        "Basis laut installiertem Modusverzeichnis: usb.",
+        "Frequenzlage, USB-Basis und Empfangsqualität prüfen. Ausbleibende Decodierung beweist weder Bandruhe noch einen Defekt.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "jt9",
+      "custom": false,
+      "selectors": "",
+      "document_id": "help-standarddecoder"
+    },
+    {
+      "id": "mode-wspr",
+      "title": "WSPR",
+      "summary": "WSPR: digitaler Amateurfunkmodus mit zeit-/rahmenabhängiger Auswertung. Richtigen Modus und ausreichende Beobachtungszeit wählen.",
+      "body": [
+        "WSPR: digitaler Amateurfunkmodus mit zeit-/rahmenabhängiger Auswertung. Richtigen Modus und ausreichende Beobachtungszeit wählen.",
+        "Basis laut installiertem Modusverzeichnis: usb.",
+        "Frequenzlage, USB-Basis und Empfangsqualität prüfen. Ausbleibende Decodierung beweist weder Bandruhe noch einen Defekt.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "wspr",
+      "custom": false,
+      "selectors": "",
+      "document_id": "help-standarddecoder"
+    },
+    {
+      "id": "mode-fst4",
+      "title": "FST4",
+      "summary": "FST4: digitaler Amateurfunkmodus mit zeit-/rahmenabhängiger Auswertung. Richtigen Modus und ausreichende Beobachtungszeit wählen.",
+      "body": [
+        "FST4: digitaler Amateurfunkmodus mit zeit-/rahmenabhängiger Auswertung. Richtigen Modus und ausreichende Beobachtungszeit wählen.",
+        "Basis laut installiertem Modusverzeichnis: usb.",
+        "Frequenzlage, USB-Basis und Empfangsqualität prüfen. Ausbleibende Decodierung beweist weder Bandruhe noch einen Defekt.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "fst4",
+      "custom": false,
+      "selectors": "",
+      "document_id": "help-standarddecoder"
+    },
+    {
+      "id": "mode-fst4w",
+      "title": "FST4W",
+      "summary": "FST4 W: digitaler Amateurfunkmodus mit zeit-/rahmenabhängiger Auswertung. Richtigen Modus und ausreichende Beobachtungszeit wählen.",
+      "body": [
+        "FST4 W: digitaler Amateurfunkmodus mit zeit-/rahmenabhängiger Auswertung. Richtigen Modus und ausreichende Beobachtungszeit wählen.",
+        "Basis laut installiertem Modusverzeichnis: usb.",
+        "Frequenzlage, USB-Basis und Empfangsqualität prüfen. Ausbleibende Decodierung beweist weder Bandruhe noch einen Defekt.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "fst4w",
+      "custom": false,
+      "selectors": "",
+      "document_id": "help-standarddecoder"
+    },
+    {
+      "id": "mode-q65",
+      "title": "Q65",
+      "summary": "Q65: digitaler Amateurfunkmodus mit zeit-/rahmenabhängiger Auswertung. Richtigen Modus und ausreichende Beobachtungszeit wählen.",
+      "body": [
+        "Q65: digitaler Amateurfunkmodus mit zeit-/rahmenabhängiger Auswertung. Richtigen Modus und ausreichende Beobachtungszeit wählen.",
+        "Basis laut installiertem Modusverzeichnis: usb.",
+        "Frequenzlage, USB-Basis und Empfangsqualität prüfen. Ausbleibende Decodierung beweist weder Bandruhe noch einen Defekt.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "q65",
+      "custom": false,
+      "selectors": "",
+      "document_id": "help-standarddecoder"
+    },
+    {
+      "id": "mode-msk144",
+      "title": "MSK144",
+      "summary": "MSK144: digitaler Amateurfunkmodus mit zeit-/rahmenabhängiger Auswertung. Richtigen Modus und ausreichende Beobachtungszeit wählen.",
+      "body": [
+        "MSK144: digitaler Amateurfunkmodus mit zeit-/rahmenabhängiger Auswertung. Richtigen Modus und ausreichende Beobachtungszeit wählen.",
+        "Basis laut installiertem Modusverzeichnis: usb.",
+        "Frequenzlage, USB-Basis und Empfangsqualität prüfen. Ausbleibende Decodierung beweist weder Bandruhe noch einen Defekt.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "msk144",
+      "custom": false,
+      "selectors": "",
+      "document_id": "help-standarddecoder"
+    },
+    {
+      "id": "mode-js8",
+      "title": "JS8Call",
+      "summary": "JS8 Call: digitaler Amateurfunkmodus mit zeit-/rahmenabhängiger Auswertung. Richtigen Modus und ausreichende Beobachtungszeit wählen.",
+      "body": [
+        "JS8 Call: digitaler Amateurfunkmodus mit zeit-/rahmenabhängiger Auswertung. Richtigen Modus und ausreichende Beobachtungszeit wählen.",
+        "Basis laut installiertem Modusverzeichnis: usb.",
+        "Frequenzlage, USB-Basis und Empfangsqualität prüfen. Ausbleibende Decodierung beweist weder Bandruhe noch einen Defekt.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "js8",
+      "custom": false,
+      "selectors": "",
+      "document_id": "help-standarddecoder"
+    },
+    {
+      "id": "mode-packet",
+      "title": "Packet",
+      "summary": "Packet: das entsprechende Funkdatenformat auswerten. Gleicher Frequenzbereich bedeutet nicht gleiches Protokoll.",
+      "body": [
+        "Packet: das entsprechende Funkdatenformat auswerten. Gleicher Frequenzbereich bedeutet nicht gleiches Protokoll.",
+        "Basis laut installiertem Modusverzeichnis: nfm.",
+        "Rahmen-/Positionsdaten müssen tatsächlich empfangen werden. Rechte und Datenschutz beachten; keine fehlenden Nutzdaten erfinden.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "packet",
+      "custom": false,
+      "selectors": "",
+      "document_id": "help-standarddecoder"
+    },
+    {
+      "id": "mode-ais",
+      "title": "AIS",
+      "summary": "AIS: das entsprechende Funkdatenformat auswerten. Gleicher Frequenzbereich bedeutet nicht gleiches Protokoll.",
+      "body": [
+        "AIS: das entsprechende Funkdatenformat auswerten. Gleicher Frequenzbereich bedeutet nicht gleiches Protokoll.",
+        "Basis laut installiertem Modusverzeichnis: nfm.",
+        "Rahmen-/Positionsdaten müssen tatsächlich empfangen werden. Rechte und Datenschutz beachten; keine fehlenden Nutzdaten erfinden.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "ais",
+      "custom": false,
+      "selectors": "",
+      "document_id": "help-standarddecoder"
+    },
+    {
+      "id": "mode-page",
+      "title": "Page",
+      "summary": "Page: Decoder für das gleichnamige eingebaute Signalformat. Nur passende Aussendungen können gültige Meldungen liefern.",
+      "body": [
+        "Page: Decoder für das gleichnamige eingebaute Signalformat. Nur passende Aussendungen können gültige Meldungen liefern.",
+        "Basis laut installiertem Modusverzeichnis: nfm.",
+        "Frequenz, Basisdemodulation und Format zuerst prüfen; die Modusauswahl ist kein automatischer Signalsucher.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "page",
+      "custom": false,
+      "selectors": "",
+      "document_id": "help-standarddecoder"
+    },
+    {
+      "id": "mode-cwdecoder",
+      "title": "CW Decoder",
+      "summary": "CW Decoder: passende Morse-/RTTY-Signale bzw. mehrere erkennbare Teilspuren auswerten.",
+      "body": [
+        "CW Decoder: passende Morse-/RTTY-Signale bzw. mehrere erkennbare Teilspuren auswerten.",
+        "Basis laut installiertem Modusverzeichnis: usb, lsb.",
+        "Erkennung ist von Signalqualität, Filterung und tatsächlich vorhandenem passenden Signal abhängig.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "cwdecoder",
+      "custom": false,
+      "selectors": "",
+      "document_id": "help-standarddecoder"
+    },
+    {
+      "id": "mode-dcf77",
+      "title": "DCF77 Zeitcode",
+      "summary": "DCF77 auf 77,5 kHz: AM-Zeitcode. Auf gültigen vollständigen Rahmen warten; reine Impulsanzeige ist noch keine bestätigte Zeitmeldung.",
+      "body": [
+        "DCF77 auf 77,5 kHz: AM-Zeitcode. Auf gültigen vollständigen Rahmen warten; reine Impulsanzeige ist noch keine bestätigte Zeitmeldung.",
+        "Basis laut installiertem Modusverzeichnis: am.",
+        "Auswahl im Zusatzdecoderfenster, danach bewusst Öffnen. Keine automatische Profil- oder Frequenzsuche.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "dcf77",
+      "custom": true,
+      "selectors": "",
+      "document_id": "help-zusatzdecoder"
+    },
+    {
+      "id": "mode-jjy",
+      "title": "JJY AM Zeitcode",
+      "summary": "JJY auf 40/60 kHz: japanisches AM-Zeitcodeformat. Nur bei passendem realem Signal sinnvoll.",
+      "body": [
+        "JJY auf 40/60 kHz: japanisches AM-Zeitcodeformat. Nur bei passendem realem Signal sinnvoll.",
+        "Basis laut installiertem Modusverzeichnis: am.",
+        "Auswahl im Zusatzdecoderfenster, danach bewusst Öffnen. Keine automatische Profil- oder Frequenzsuche.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "jjy",
+      "custom": true,
+      "selectors": "",
+      "document_id": "help-zusatzdecoder"
+    },
+    {
+      "id": "mode-msf",
+      "title": "MSF 60 kHz Zeitcode",
+      "summary": "MSF auf 60 kHz: eigenes AM-Zeitcodeformat, nicht mit DCF77 oder JJY austauschbar.",
+      "body": [
+        "MSF auf 60 kHz: eigenes AM-Zeitcodeformat, nicht mit DCF77 oder JJY austauschbar.",
+        "Basis laut installiertem Modusverzeichnis: am.",
+        "Auswahl im Zusatzdecoderfenster, danach bewusst Öffnen. Keine automatische Profil- oder Frequenzsuche.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "msf",
+      "custom": true,
+      "selectors": "",
+      "document_id": "help-zusatzdecoder"
+    },
+    {
+      "id": "mode-als162",
+      "title": "ALS162 Phasen-Zeitcode",
+      "summary": "ALS162 auf 162 kHz: Phasen-Zeitcode. Richtigen Decoder statt eines beliebigen AM-Zeitcodeformats verwenden.",
+      "body": [
+        "ALS162 auf 162 kHz: Phasen-Zeitcode. Richtigen Decoder statt eines beliebigen AM-Zeitcodeformats verwenden.",
+        "Basis laut installiertem Modusverzeichnis: am.",
+        "Auswahl im Zusatzdecoderfenster, danach bewusst Öffnen. Keine automatische Profil- oder Frequenzsuche.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "als162",
+      "custom": true,
+      "selectors": "",
+      "document_id": "help-zusatzdecoder"
+    },
+    {
+      "id": "mode-qo100cw",
+      "title": "QO-100 CW Decoder",
+      "summary": "QO-100-CW: Morse-/Bakensignal des vorgesehenen Downlinks auswerten. Angezeigte RF-Frequenz und eventuellen Umsetzer/LO beachten.",
+      "body": [
+        "QO-100-CW: Morse-/Bakensignal des vorgesehenen Downlinks auswerten. Angezeigte RF-Frequenz und eventuellen Umsetzer/LO beachten.",
+        "Basis laut installiertem Modusverzeichnis: usb.",
+        "Auswahl im Zusatzdecoderfenster, danach bewusst Öffnen. Keine automatische Profil- oder Frequenzsuche.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "qo100cw",
+      "custom": true,
+      "selectors": "",
+      "document_id": "help-zusatzdecoder"
+    },
+    {
+      "id": "mode-qo100bpsk400",
+      "title": "QO-100 BPSK400",
+      "summary": "QO-100 BPSK400: passendes Bakendatensignal auswerten. Kein allgemeiner Decoder für alle QO-100-Aussendungen.",
+      "body": [
+        "QO-100 BPSK400: passendes Bakendatensignal auswerten. Kein allgemeiner Decoder für alle QO-100-Aussendungen.",
+        "Basis laut installiertem Modusverzeichnis: usb.",
+        "Auswahl im Zusatzdecoderfenster, danach bewusst Öffnen. Keine automatische Profil- oder Frequenzsuche.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "qo100bpsk400",
+      "custom": true,
+      "selectors": "",
+      "document_id": "help-zusatzdecoder"
+    },
+    {
+      "id": "mode-cwskimmer",
+      "title": "CW Skimmer",
+      "summary": "CW Skimmer: passende Morse-/RTTY-Signale bzw. mehrere erkennbare Teilspuren auswerten.",
+      "body": [
+        "CW Skimmer: passende Morse-/RTTY-Signale bzw. mehrere erkennbare Teilspuren auswerten.",
+        "Basis laut installiertem Modusverzeichnis: interner direkter Signalweg.",
+        "Erkennung ist von Signalqualität, Filterung und tatsächlich vorhandenem passenden Signal abhängig.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "cwskimmer",
+      "custom": false,
+      "selectors": "",
+      "document_id": "help-standarddecoder"
+    },
+    {
+      "id": "mode-rttyskimmer",
+      "title": "RTTY Skimmer",
+      "summary": "RTTY Skimmer: RTTY-Variante mit der im Namen bezeichneten Kombination aus Shift/Rate wählen.",
+      "body": [
+        "RTTY Skimmer: RTTY-Variante mit der im Namen bezeichneten Kombination aus Shift/Rate wählen.",
+        "Basis laut installiertem Modusverzeichnis: interner direkter Signalweg.",
+        "Varianten sind nicht beliebig austauschbar. USB/LSB, Filter und genaue Signallage prüfen.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "rttyskimmer",
+      "custom": false,
+      "selectors": "",
+      "document_id": "help-standarddecoder"
+    },
+    {
+      "id": "mode-sstv",
+      "title": "SSTV",
+      "summary": "SSTV: Bild-/Rasterübertragung passend zum Decoder auswerten.",
+      "body": [
+        "SSTV: Bild-/Rasterübertragung passend zum Decoder auswerten.",
+        "Basis laut installiertem Modusverzeichnis: usb, lsb, nfm.",
+        "Richtiges Seitenband und genügend Zeit für den Bildaufbau vorsehen. Keine Ausgabe aus Onlinekarten ableiten.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "sstv",
+      "custom": false,
+      "selectors": "",
+      "document_id": "help-standarddecoder"
+    },
+    {
+      "id": "mode-fax",
+      "title": "Fax",
+      "summary": "Fax: Bild-/Rasterübertragung passend zum Decoder auswerten.",
+      "body": [
+        "Fax: Bild-/Rasterübertragung passend zum Decoder auswerten.",
+        "Basis laut installiertem Modusverzeichnis: usb.",
+        "Richtiges Seitenband und genügend Zeit für den Bildaufbau vorsehen. Keine Ausgabe aus Onlinekarten ableiten.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "fax",
+      "custom": false,
+      "selectors": "",
+      "document_id": "help-standarddecoder"
+    },
+    {
+      "id": "mode-selcall",
+      "title": "SelCall",
+      "summary": "SelCall: Decoder für das gleichnamige eingebaute Signalformat. Nur passende Aussendungen können gültige Meldungen liefern.",
+      "body": [
+        "SelCall: Decoder für das gleichnamige eingebaute Signalformat. Nur passende Aussendungen können gültige Meldungen liefern.",
+        "Basis laut installiertem Modusverzeichnis: nfm.",
+        "Frequenz, Basisdemodulation und Format zuerst prüfen; die Modusauswahl ist kein automatischer Signalsucher.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "selcall",
+      "custom": false,
+      "selectors": "",
+      "document_id": "help-standarddecoder"
+    },
+    {
+      "id": "mode-zvei",
+      "title": "Zvei",
+      "summary": "Zvei: Decoder für das gleichnamige eingebaute Signalformat. Nur passende Aussendungen können gültige Meldungen liefern.",
+      "body": [
+        "Zvei: Decoder für das gleichnamige eingebaute Signalformat. Nur passende Aussendungen können gültige Meldungen liefern.",
+        "Basis laut installiertem Modusverzeichnis: nfm.",
+        "Frequenz, Basisdemodulation und Format zuerst prüfen; die Modusauswahl ist kein automatischer Signalsucher.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "zvei",
+      "custom": false,
+      "selectors": "",
+      "document_id": "help-standarddecoder"
+    },
+    {
+      "id": "mode-eas",
+      "title": "EAS",
+      "summary": "EAS: Decoder für das gleichnamige eingebaute Signalformat. Nur passende Aussendungen können gültige Meldungen liefern.",
+      "body": [
+        "EAS: Decoder für das gleichnamige eingebaute Signalformat. Nur passende Aussendungen können gültige Meldungen liefern.",
+        "Basis laut installiertem Modusverzeichnis: nfm.",
+        "Frequenz, Basisdemodulation und Format zuerst prüfen; die Modusauswahl ist kein automatischer Signalsucher.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "eas",
+      "custom": false,
+      "selectors": "",
+      "document_id": "help-standarddecoder"
+    },
+    {
+      "id": "mode-ism",
+      "title": "ISM",
+      "summary": "ISM: das entsprechende Funkdatenformat auswerten. Gleicher Frequenzbereich bedeutet nicht gleiches Protokoll.",
+      "body": [
+        "ISM: das entsprechende Funkdatenformat auswerten. Gleicher Frequenzbereich bedeutet nicht gleiches Protokoll.",
+        "Basis laut installiertem Modusverzeichnis: interner direkter Signalweg.",
+        "Rahmen-/Positionsdaten müssen tatsächlich empfangen werden. Rechte und Datenschutz beachten; keine fehlenden Nutzdaten erfinden.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "ism",
+      "custom": false,
+      "selectors": "",
+      "document_id": "help-standarddecoder"
+    },
+    {
+      "id": "mode-wmbus",
+      "title": "WMBus",
+      "summary": "WMBus: das entsprechende Funkdatenformat auswerten. Gleicher Frequenzbereich bedeutet nicht gleiches Protokoll.",
+      "body": [
+        "WMBus: das entsprechende Funkdatenformat auswerten. Gleicher Frequenzbereich bedeutet nicht gleiches Protokoll.",
+        "Basis laut installiertem Modusverzeichnis: interner direkter Signalweg.",
+        "Rahmen-/Positionsdaten müssen tatsächlich empfangen werden. Rechte und Datenschutz beachten; keine fehlenden Nutzdaten erfinden.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "wmbus",
+      "custom": false,
+      "selectors": "",
+      "document_id": "help-standarddecoder"
+    },
+    {
+      "id": "mode-hfdl",
+      "title": "HFDL",
+      "summary": "HFDL: zum jeweiligen Flugfunk-/Luftfahrtdatenformat passende Meldungen auswerten. HFDL, VDL2, ACARS, ADS-B und UAT sind unterschiedliche Formate.",
+      "body": [
+        "HFDL: zum jeweiligen Flugfunk-/Luftfahrtdatenformat passende Meldungen auswerten. HFDL, VDL2, ACARS, ADS-B und UAT sind unterschiedliche Formate.",
+        "Basis laut installiertem Modusverzeichnis: usb.",
+        "Band, Frequenz, Basisdemodulation und verfügbare Bandbreite müssen passen. Eine Karte allein ist kein lokaler Funkempfangsnachweis.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "hfdl",
+      "custom": false,
+      "selectors": "",
+      "document_id": "help-standarddecoder"
+    },
+    {
+      "id": "mode-vdl2",
+      "title": "VDL2",
+      "summary": "VDL2: zum jeweiligen Flugfunk-/Luftfahrtdatenformat passende Meldungen auswerten. HFDL, VDL2, ACARS, ADS-B und UAT sind unterschiedliche Formate.",
+      "body": [
+        "VDL2: zum jeweiligen Flugfunk-/Luftfahrtdatenformat passende Meldungen auswerten. HFDL, VDL2, ACARS, ADS-B und UAT sind unterschiedliche Formate.",
+        "Basis laut installiertem Modusverzeichnis: nfm.",
+        "Band, Frequenz, Basisdemodulation und verfügbare Bandbreite müssen passen. Eine Karte allein ist kein lokaler Funkempfangsnachweis.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "vdl2",
+      "custom": false,
+      "selectors": "",
+      "document_id": "help-standarddecoder"
+    },
+    {
+      "id": "mode-acars",
+      "title": "ACARS",
+      "summary": "ACARS: zum jeweiligen Flugfunk-/Luftfahrtdatenformat passende Meldungen auswerten. HFDL, VDL2, ACARS, ADS-B und UAT sind unterschiedliche Formate.",
+      "body": [
+        "ACARS: zum jeweiligen Flugfunk-/Luftfahrtdatenformat passende Meldungen auswerten. HFDL, VDL2, ACARS, ADS-B und UAT sind unterschiedliche Formate.",
+        "Basis laut installiertem Modusverzeichnis: am.",
+        "Band, Frequenz, Basisdemodulation und verfügbare Bandbreite müssen passen. Eine Karte allein ist kein lokaler Funkempfangsnachweis.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "acars",
+      "custom": false,
+      "selectors": "",
+      "document_id": "help-standarddecoder"
+    },
+    {
+      "id": "mode-adsb",
+      "title": "ADSB",
+      "summary": "ADSB: zum jeweiligen Flugfunk-/Luftfahrtdatenformat passende Meldungen auswerten. HFDL, VDL2, ACARS, ADS-B und UAT sind unterschiedliche Formate.",
+      "body": [
+        "ADSB: zum jeweiligen Flugfunk-/Luftfahrtdatenformat passende Meldungen auswerten. HFDL, VDL2, ACARS, ADS-B und UAT sind unterschiedliche Formate.",
+        "Basis laut installiertem Modusverzeichnis: interner direkter Signalweg.",
+        "Band, Frequenz, Basisdemodulation und verfügbare Bandbreite müssen passen. Eine Karte allein ist kein lokaler Funkempfangsnachweis.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "adsb",
+      "custom": false,
+      "selectors": "",
+      "document_id": "help-standarddecoder"
+    },
+    {
+      "id": "mode-uat",
+      "title": "UAT",
+      "summary": "UAT: zum jeweiligen Flugfunk-/Luftfahrtdatenformat passende Meldungen auswerten. HFDL, VDL2, ACARS, ADS-B und UAT sind unterschiedliche Formate.",
+      "body": [
+        "UAT: zum jeweiligen Flugfunk-/Luftfahrtdatenformat passende Meldungen auswerten. HFDL, VDL2, ACARS, ADS-B und UAT sind unterschiedliche Formate.",
+        "Basis laut installiertem Modusverzeichnis: interner direkter Signalweg.",
+        "Band, Frequenz, Basisdemodulation und verfügbare Bandbreite müssen passen. Eine Karte allein ist kein lokaler Funkempfangsnachweis.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "uat",
+      "custom": false,
+      "selectors": "",
+      "document_id": "help-standarddecoder"
+    },
+    {
+      "id": "mode-lora-wan",
+      "title": "LoRa WAN",
+      "summary": "LoRa WAN: das entsprechende Funkdatenformat auswerten. Gleicher Frequenzbereich bedeutet nicht gleiches Protokoll.",
+      "body": [
+        "LoRa WAN: das entsprechende Funkdatenformat auswerten. Gleicher Frequenzbereich bedeutet nicht gleiches Protokoll.",
+        "Basis laut installiertem Modusverzeichnis: interner direkter Signalweg.",
+        "Rahmen-/Positionsdaten müssen tatsächlich empfangen werden. Rechte und Datenschutz beachten; keine fehlenden Nutzdaten erfinden.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "lora-wan",
+      "custom": false,
+      "selectors": "",
+      "document_id": "help-standarddecoder"
+    },
+    {
+      "id": "mode-lora-aprs",
+      "title": "LoRa APRS",
+      "summary": "LoRa APRS: das entsprechende Funkdatenformat auswerten. Gleicher Frequenzbereich bedeutet nicht gleiches Protokoll.",
+      "body": [
+        "LoRa APRS: das entsprechende Funkdatenformat auswerten. Gleicher Frequenzbereich bedeutet nicht gleiches Protokoll.",
+        "Basis laut installiertem Modusverzeichnis: interner direkter Signalweg.",
+        "Rahmen-/Positionsdaten müssen tatsächlich empfangen werden. Rechte und Datenschutz beachten; keine fehlenden Nutzdaten erfinden.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "lora-aprs",
+      "custom": false,
+      "selectors": "",
+      "document_id": "help-standarddecoder"
+    },
+    {
+      "id": "mode-lora-fanet",
+      "title": "LoRa FANET",
+      "summary": "LoRa FANET: das entsprechende Funkdatenformat auswerten. Gleicher Frequenzbereich bedeutet nicht gleiches Protokoll.",
+      "body": [
+        "LoRa FANET: das entsprechende Funkdatenformat auswerten. Gleicher Frequenzbereich bedeutet nicht gleiches Protokoll.",
+        "Basis laut installiertem Modusverzeichnis: interner direkter Signalweg.",
+        "Rahmen-/Positionsdaten müssen tatsächlich empfangen werden. Rechte und Datenschutz beachten; keine fehlenden Nutzdaten erfinden.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "lora-fanet",
+      "custom": false,
+      "selectors": "",
+      "document_id": "help-standarddecoder"
+    },
+    {
+      "id": "mode-meshtastic",
+      "title": "Meshtastic",
+      "summary": "Meshtastic: das entsprechende Funkdatenformat auswerten. Gleicher Frequenzbereich bedeutet nicht gleiches Protokoll.",
+      "body": [
+        "Meshtastic: das entsprechende Funkdatenformat auswerten. Gleicher Frequenzbereich bedeutet nicht gleiches Protokoll.",
+        "Basis laut installiertem Modusverzeichnis: interner direkter Signalweg.",
+        "Rahmen-/Positionsdaten müssen tatsächlich empfangen werden. Rechte und Datenschutz beachten; keine fehlenden Nutzdaten erfinden.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "meshtastic",
+      "custom": false,
+      "selectors": "",
+      "document_id": "help-standarddecoder"
+    },
+    {
+      "id": "mode-meshcore",
+      "title": "Meshcore",
+      "summary": "Meshcore: das entsprechende Funkdatenformat auswerten. Gleicher Frequenzbereich bedeutet nicht gleiches Protokoll.",
+      "body": [
+        "Meshcore: das entsprechende Funkdatenformat auswerten. Gleicher Frequenzbereich bedeutet nicht gleiches Protokoll.",
+        "Basis laut installiertem Modusverzeichnis: interner direkter Signalweg.",
+        "Rahmen-/Positionsdaten müssen tatsächlich empfangen werden. Rechte und Datenschutz beachten; keine fehlenden Nutzdaten erfinden.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "meshcore",
+      "custom": false,
+      "selectors": "",
+      "document_id": "help-standarddecoder"
+    },
+    {
+      "id": "mode-meshcom",
+      "title": "MeshCom",
+      "summary": "MeshCom: das entsprechende Funkdatenformat auswerten. Gleicher Frequenzbereich bedeutet nicht gleiches Protokoll.",
+      "body": [
+        "MeshCom: das entsprechende Funkdatenformat auswerten. Gleicher Frequenzbereich bedeutet nicht gleiches Protokoll.",
+        "Basis laut installiertem Modusverzeichnis: interner direkter Signalweg.",
+        "Rahmen-/Positionsdaten müssen tatsächlich empfangen werden. Rechte und Datenschutz beachten; keine fehlenden Nutzdaten erfinden.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "meshcom",
+      "custom": false,
+      "selectors": "",
+      "document_id": "help-standarddecoder"
+    },
+    {
+      "id": "mode-sonde-rs41",
+      "title": "Sonde RS41",
+      "summary": "Sonde RS41: Telemetrie des gewählten Sondentyps auswerten. Ein anderer Sondentyp kann trotz ähnlicher Frequenz einen anderen Decoder benötigen.",
+      "body": [
+        "Sonde RS41: Telemetrie des gewählten Sondentyps auswerten. Ein anderer Sondentyp kann trotz ähnlicher Frequenz einen anderen Decoder benötigen.",
+        "Basis laut installiertem Modusverzeichnis: nfm.",
+        "Vorhandene passende Bookmarks und Profilbereich prüfen. Kartenpositionen nur aus verfügbaren gültigen Meldungen ableiten.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "sonde-rs41",
+      "custom": false,
+      "selectors": "",
+      "document_id": "help-standarddecoder"
+    },
+    {
+      "id": "mode-sonde-dfm9",
+      "title": "Sonde DFM9",
+      "summary": "Sonde DFM9: Telemetrie des gewählten Sondentyps auswerten. Ein anderer Sondentyp kann trotz ähnlicher Frequenz einen anderen Decoder benötigen.",
+      "body": [
+        "Sonde DFM9: Telemetrie des gewählten Sondentyps auswerten. Ein anderer Sondentyp kann trotz ähnlicher Frequenz einen anderen Decoder benötigen.",
+        "Basis laut installiertem Modusverzeichnis: nfm.",
+        "Vorhandene passende Bookmarks und Profilbereich prüfen. Kartenpositionen nur aus verfügbaren gültigen Meldungen ableiten.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "sonde-dfm9",
+      "custom": false,
+      "selectors": "",
+      "document_id": "help-standarddecoder"
+    },
+    {
+      "id": "mode-sonde-dfm17",
+      "title": "Sonde DFM17",
+      "summary": "Sonde DFM17: Telemetrie des gewählten Sondentyps auswerten. Ein anderer Sondentyp kann trotz ähnlicher Frequenz einen anderen Decoder benötigen.",
+      "body": [
+        "Sonde DFM17: Telemetrie des gewählten Sondentyps auswerten. Ein anderer Sondentyp kann trotz ähnlicher Frequenz einen anderen Decoder benötigen.",
+        "Basis laut installiertem Modusverzeichnis: nfm.",
+        "Vorhandene passende Bookmarks und Profilbereich prüfen. Kartenpositionen nur aus verfügbaren gültigen Meldungen ableiten.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "sonde-dfm17",
+      "custom": false,
+      "selectors": "",
+      "document_id": "help-standarddecoder"
+    },
+    {
+      "id": "mode-sonde-mts01",
+      "title": "Sonde MTS01",
+      "summary": "Sonde MTS01: Telemetrie des gewählten Sondentyps auswerten. Ein anderer Sondentyp kann trotz ähnlicher Frequenz einen anderen Decoder benötigen.",
+      "body": [
+        "Sonde MTS01: Telemetrie des gewählten Sondentyps auswerten. Ein anderer Sondentyp kann trotz ähnlicher Frequenz einen anderen Decoder benötigen.",
+        "Basis laut installiertem Modusverzeichnis: nfm.",
+        "Vorhandene passende Bookmarks und Profilbereich prüfen. Kartenpositionen nur aus verfügbaren gültigen Meldungen ableiten.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "sonde-mts01",
+      "custom": false,
+      "selectors": "",
+      "document_id": "help-standarddecoder"
+    },
+    {
+      "id": "mode-sonde-m10",
+      "title": "Sonde M10",
+      "summary": "Sonde M10: Telemetrie des gewählten Sondentyps auswerten. Ein anderer Sondentyp kann trotz ähnlicher Frequenz einen anderen Decoder benötigen.",
+      "body": [
+        "Sonde M10: Telemetrie des gewählten Sondentyps auswerten. Ein anderer Sondentyp kann trotz ähnlicher Frequenz einen anderen Decoder benötigen.",
+        "Basis laut installiertem Modusverzeichnis: nfm.",
+        "Vorhandene passende Bookmarks und Profilbereich prüfen. Kartenpositionen nur aus verfügbaren gültigen Meldungen ableiten.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "sonde-m10",
+      "custom": false,
+      "selectors": "",
+      "document_id": "help-standarddecoder"
+    },
+    {
+      "id": "mode-sonde-m20",
+      "title": "Sonde M20",
+      "summary": "Sonde M20: Telemetrie des gewählten Sondentyps auswerten. Ein anderer Sondentyp kann trotz ähnlicher Frequenz einen anderen Decoder benötigen.",
+      "body": [
+        "Sonde M20: Telemetrie des gewählten Sondentyps auswerten. Ein anderer Sondentyp kann trotz ähnlicher Frequenz einen anderen Decoder benötigen.",
+        "Basis laut installiertem Modusverzeichnis: nfm.",
+        "Vorhandene passende Bookmarks und Profilbereich prüfen. Kartenpositionen nur aus verfügbaren gültigen Meldungen ableiten.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "sonde-m20",
+      "custom": false,
+      "selectors": "",
+      "document_id": "help-standarddecoder"
+    },
+    {
+      "id": "mode-mt63-500-s",
+      "title": "MT63 500 · Short",
+      "summary": "MT63500 mit kurzem Interleaving. Nennbandbreite500 Hz und Short/Long-Variante müssen zum realen Signal passen.",
+      "body": [
+        "MT63500 mit kurzem Interleaving. Nennbandbreite500 Hz und Short/Long-Variante müssen zum realen Signal passen.",
+        "Basis laut installiertem Modusverzeichnis: usb.",
+        "Auswahl im Zusatzdecoderfenster, danach bewusst Öffnen. Keine automatische Profil- oder Frequenzsuche.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "mt63-500-s",
+      "custom": true,
+      "selectors": "",
+      "document_id": "help-zusatzdecoder"
+    },
+    {
+      "id": "mode-mt63-500-l",
+      "title": "MT63 500 · Long",
+      "summary": "MT63500 mit langem Interleaving. Nennbandbreite500 Hz und Short/Long-Variante müssen zum realen Signal passen.",
+      "body": [
+        "MT63500 mit langem Interleaving. Nennbandbreite500 Hz und Short/Long-Variante müssen zum realen Signal passen.",
+        "Basis laut installiertem Modusverzeichnis: usb.",
+        "Auswahl im Zusatzdecoderfenster, danach bewusst Öffnen. Keine automatische Profil- oder Frequenzsuche.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "mt63-500-l",
+      "custom": true,
+      "selectors": "",
+      "document_id": "help-zusatzdecoder"
+    },
+    {
+      "id": "mode-mt63-1000-s",
+      "title": "MT63 1000 · Short",
+      "summary": "MT631000 mit kurzem Interleaving. Nennbandbreite1000 Hz und Short/Long-Variante müssen zum realen Signal passen.",
+      "body": [
+        "MT631000 mit kurzem Interleaving. Nennbandbreite1000 Hz und Short/Long-Variante müssen zum realen Signal passen.",
+        "Basis laut installiertem Modusverzeichnis: usb.",
+        "Auswahl im Zusatzdecoderfenster, danach bewusst Öffnen. Keine automatische Profil- oder Frequenzsuche.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "mt63-1000-s",
+      "custom": true,
+      "selectors": "",
+      "document_id": "help-zusatzdecoder"
+    },
+    {
+      "id": "mode-mt63-1000-l",
+      "title": "MT63 1000 · Long",
+      "summary": "MT631000 mit langem Interleaving. Nennbandbreite1000 Hz und Short/Long-Variante müssen zum realen Signal passen.",
+      "body": [
+        "MT631000 mit langem Interleaving. Nennbandbreite1000 Hz und Short/Long-Variante müssen zum realen Signal passen.",
+        "Basis laut installiertem Modusverzeichnis: usb.",
+        "Auswahl im Zusatzdecoderfenster, danach bewusst Öffnen. Keine automatische Profil- oder Frequenzsuche.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "mt63-1000-l",
+      "custom": true,
+      "selectors": "",
+      "document_id": "help-zusatzdecoder"
+    },
+    {
+      "id": "mode-mt63-2000-s",
+      "title": "MT63 2000 · Short",
+      "summary": "MT632000 mit kurzem Interleaving. Nennbandbreite2000 Hz und Short/Long-Variante müssen zum realen Signal passen.",
+      "body": [
+        "MT632000 mit kurzem Interleaving. Nennbandbreite2000 Hz und Short/Long-Variante müssen zum realen Signal passen.",
+        "Basis laut installiertem Modusverzeichnis: usb.",
+        "Auswahl im Zusatzdecoderfenster, danach bewusst Öffnen. Keine automatische Profil- oder Frequenzsuche.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "mt63-2000-s",
+      "custom": true,
+      "selectors": "",
+      "document_id": "help-zusatzdecoder"
+    },
+    {
+      "id": "mode-mt63-2000-l",
+      "title": "MT63 2000 · Long",
+      "summary": "MT632000 mit langem Interleaving. Nennbandbreite2000 Hz und Short/Long-Variante müssen zum realen Signal passen.",
+      "body": [
+        "MT632000 mit langem Interleaving. Nennbandbreite2000 Hz und Short/Long-Variante müssen zum realen Signal passen.",
+        "Basis laut installiertem Modusverzeichnis: usb.",
+        "Auswahl im Zusatzdecoderfenster, danach bewusst Öffnen. Keine automatische Profil- oder Frequenzsuche.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "mt63-2000-l",
+      "custom": true,
+      "selectors": "",
+      "document_id": "help-zusatzdecoder"
+    },
+    {
+      "id": "mode-contestia8-250",
+      "title": "Contestia 8/250",
+      "summary": "Contestia8/250: eigener digitaler Textmodus, nicht derselbe Decoder wie Olivia8/250. Variante und Basis prüfen.",
+      "body": [
+        "Contestia8/250: eigener digitaler Textmodus, nicht derselbe Decoder wie Olivia8/250. Variante und Basis prüfen.",
+        "Basis laut installiertem Modusverzeichnis: usb.",
+        "Auswahl im Zusatzdecoderfenster, danach bewusst Öffnen. Keine automatische Profil- oder Frequenzsuche.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "contestia8-250",
+      "custom": true,
+      "selectors": "",
+      "document_id": "help-zusatzdecoder"
+    },
+    {
+      "id": "mode-contestia16-500",
+      "title": "Contestia 16/500",
+      "summary": "Contestia16/500: Textformat mit16 Tönen/500 Hz-Variante. Nur passende Aussendungen ergeben sinnvollen Text.",
+      "body": [
+        "Contestia16/500: Textformat mit16 Tönen/500 Hz-Variante. Nur passende Aussendungen ergeben sinnvollen Text.",
+        "Basis laut installiertem Modusverzeichnis: usb.",
+        "Auswahl im Zusatzdecoderfenster, danach bewusst Öffnen. Keine automatische Profil- oder Frequenzsuche.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "contestia16-500",
+      "custom": true,
+      "selectors": "",
+      "document_id": "help-zusatzdecoder"
+    },
+    {
+      "id": "mode-olivia8-250",
+      "title": "Olivia 8/250 · Text",
+      "summary": "Olivia8/250: robuster digitaler Textmodus mit8 Tönen und250 Hz-Nennbandbreite. Richtige Variante und USB-Basis wählen.",
+      "body": [
+        "Olivia8/250: robuster digitaler Textmodus mit8 Tönen und250 Hz-Nennbandbreite. Richtige Variante und USB-Basis wählen.",
+        "Basis laut installiertem Modusverzeichnis: usb.",
+        "Auswahl im Zusatzdecoderfenster, danach bewusst Öffnen. Keine automatische Profil- oder Frequenzsuche.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "olivia8-250",
+      "custom": true,
+      "selectors": "",
+      "document_id": "help-zusatzdecoder"
+    },
+    {
+      "id": "mode-olivia16-500",
+      "title": "Olivia 16/500 · Text",
+      "summary": "Olivia16/500: digitaler Textmodus mit16 Tönen und500 Hz-Nennbandbreite. Nicht mit8/250 verwechseln.",
+      "body": [
+        "Olivia16/500: digitaler Textmodus mit16 Tönen und500 Hz-Nennbandbreite. Nicht mit8/250 verwechseln.",
+        "Basis laut installiertem Modusverzeichnis: usb.",
+        "Auswahl im Zusatzdecoderfenster, danach bewusst Öffnen. Keine automatische Profil- oder Frequenzsuche.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "olivia16-500",
+      "custom": true,
+      "selectors": "",
+      "document_id": "help-zusatzdecoder"
+    },
+    {
+      "id": "mode-mfsk16",
+      "title": "MFSK16 · Text/Bild",
+      "summary": "MFSK16: Text-/Bildübertragungen des passenden MFSK-Formats. Bilder erscheinen nur aus tatsächlichen Decoderereignissen.",
+      "body": [
+        "MFSK16: Text-/Bildübertragungen des passenden MFSK-Formats. Bilder erscheinen nur aus tatsächlichen Decoderereignissen.",
+        "Basis laut installiertem Modusverzeichnis: usb.",
+        "Auswahl im Zusatzdecoderfenster, danach bewusst Öffnen. Keine automatische Profil- oder Frequenzsuche.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "mfsk16",
+      "custom": true,
+      "selectors": "",
+      "document_id": "help-zusatzdecoder"
+    },
+    {
+      "id": "mode-mfsk32",
+      "title": "MFSK32 · Text/Bild",
+      "summary": "MFSK32: eigene MFSK-Variante für Text/Bild; Format und Signalbandbreite müssen passen.",
+      "body": [
+        "MFSK32: eigene MFSK-Variante für Text/Bild; Format und Signalbandbreite müssen passen.",
+        "Basis laut installiertem Modusverzeichnis: usb.",
+        "Auswahl im Zusatzdecoderfenster, danach bewusst Öffnen. Keine automatische Profil- oder Frequenzsuche.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "mfsk32",
+      "custom": true,
+      "selectors": "",
+      "document_id": "help-zusatzdecoder"
+    },
+    {
+      "id": "mode-feldhell",
+      "title": "Feld-Hell · Raster",
+      "summary": "Feld-Hell: Zeichen als empfangenes Raster/Bild ansehen. Eine Rasterausgabe ist nicht automatisch fehlerfreier erkannter Klartext.",
+      "body": [
+        "Feld-Hell: Zeichen als empfangenes Raster/Bild ansehen. Eine Rasterausgabe ist nicht automatisch fehlerfreier erkannter Klartext.",
+        "Basis laut installiertem Modusverzeichnis: usb.",
+        "Auswahl im Zusatzdecoderfenster, danach bewusst Öffnen. Keine automatische Profil- oder Frequenzsuche.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "feldhell",
+      "custom": true,
+      "selectors": "",
+      "document_id": "help-zusatzdecoder"
+    },
+    {
+      "id": "mode-sat-ao73",
+      "title": "AO-73 / FUNcube-1 · Telemetrie",
+      "summary": "AO-73/FUNcube-1: passende empfangene Satellitentelemetrierahmen auswerten. Eine berechnete Überflugposition ist keine decodierte Telemetrie.",
+      "body": [
+        "AO-73/FUNcube-1: passende empfangene Satellitentelemetrierahmen auswerten. Eine berechnete Überflugposition ist keine decodierte Telemetrie.",
+        "Basis laut installiertem Modusverzeichnis: interner direkter Signalweg.",
+        "Auswahl im Zusatzdecoderfenster, danach bewusst Öffnen. Keine automatische Profil- oder Frequenzsuche.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "sat-ao73",
+      "custom": true,
+      "selectors": "",
+      "document_id": "help-zusatzdecoder"
+    },
+    {
+      "id": "mode-meteor-lrpt",
+      "title": "Meteor-M2-x LRPT 72k · Bilder",
+      "summary": "Meteor LRPT72 k: Bilddecoder für die passende72 k-Übertragung. Frequenztoleranz, Bandbreite und tatsächlichen Satellitenbetrieb prüfen.",
+      "body": [
+        "Meteor LRPT72 k: Bilddecoder für die passende72 k-Übertragung. Frequenztoleranz, Bandbreite und tatsächlichen Satellitenbetrieb prüfen.",
+        "Basis laut installiertem Modusverzeichnis: interner direkter Signalweg.",
+        "Auswahl im Zusatzdecoderfenster, danach bewusst Öffnen. Keine automatische Profil- oder Frequenzsuche.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "meteor-lrpt",
+      "custom": true,
+      "selectors": "",
+      "document_id": "help-zusatzdecoder"
+    },
+    {
+      "id": "mode-meteor-lrpt80",
+      "title": "Meteor-M2-x LRPT 80k · Bilder",
+      "summary": "Meteor LRPT80 k: eigene Variante für das passende80 k-Signal; kein austauschbares Preset für72 k.",
+      "body": [
+        "Meteor LRPT80 k: eigene Variante für das passende80 k-Signal; kein austauschbares Preset für72 k.",
+        "Basis laut installiertem Modusverzeichnis: interner direkter Signalweg.",
+        "Auswahl im Zusatzdecoderfenster, danach bewusst Öffnen. Keine automatische Profil- oder Frequenzsuche.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "meteor-lrpt80",
+      "custom": true,
+      "selectors": "",
+      "document_id": "help-zusatzdecoder"
+    },
+    {
+      "id": "mode-elektro-lrit",
+      "title": "Elektro-L LRIT · Bilder",
+      "summary": "Elektro-L LRIT: eigener Bilddecoder/Signalweg für die passende Satellitenübertragung. Kein aus einer Onlinekarte erzeugtes Empfangsbild.",
+      "body": [
+        "Elektro-L LRIT: eigener Bilddecoder/Signalweg für die passende Satellitenübertragung. Kein aus einer Onlinekarte erzeugtes Empfangsbild.",
+        "Basis laut installiertem Modusverzeichnis: interner direkter Signalweg.",
+        "Auswahl im Zusatzdecoderfenster, danach bewusst Öffnen. Keine automatische Profil- oder Frequenzsuche.",
+        "Hilfe auswählen ändert weder Modus noch Frequenz. Tatsächliche Bedienung bleibt rollenabhängig; Frequenz-/Bookmarkwechsel als Gast benötigen30 Sekunden Abstand."
+      ],
+      "group": "Decoder",
+      "modulation": "elektro-lrit",
+      "custom": true,
+      "selectors": "",
+      "document_id": "help-zusatzdecoder"
+    }
+  ],
+  "exact": {
+    "openwebrx-sdr-profiles-listbox": {
+      "topic": "profiles",
+      "text": "Erlaubtes Empfangsprofil wählen. Eine echte Umschaltung kann andere Hörer betreffen; Gäste warten danach 120 Sekunden."
+    },
+    "dnx-profil-ansehen": {
+      "topic": "profiles",
+      "text": "Freigegebene Profile nur ansehen. Dieser Knopf löst keinen Profilwechsel aus."
+    },
+    "dnx-pt-btn": {
+      "topic": "profiles",
+      "text": "Profiltabelle mit Suche, Bereichen und Dienstsymbolen öffnen; erst eine bewusste Empfangsauswahl kann umschalten."
+    },
+    "dnx-custom-decoder-select": {
+      "topic": "decoder",
+      "text": "Einen der 24 Zusatzdecoder für das bereits eingestellte Signal auswählen. Noch keine automatische Frequenz-/Profilwahl."
+    },
+    "dnx-custom-decoder-open": {
+      "topic": "decoder",
+      "text": "Ausgewählten Zusatzdecoder am aktuellen Signal aktivieren. Zuvor Profil, Frequenz und Format prüfen."
+    },
+    "dnx-custom-decoder-close": {
+      "topic": "decoder",
+      "text": "Zusatzdecoderfenster für diese Ansicht verbergen. Beim nächsten Neuladen erscheint es wieder neben dem Receiver."
+    },
+    "dnx-custom-decoder-minimize": {
+      "topic": "decoder",
+      "text": "Zusatzdecoderfenster minimieren oder wiederherstellen; die Frequenz wird dadurch nicht geändert."
+    },
+    "dnx-custom-decoder-header": {
+      "topic": "windows",
+      "text": "Fenster am Titel ziehen; Doppelklick setzt es wieder neben den Receiver. „?“ öffnet nur Hilfe."
+    },
+    "dnx-balloon-bookmark": {
+      "topic": "sondes",
+      "text": "Vorhandenen Sondenbookmark mit konkreter Frequenz und Typ wählen. Die Auswahl ist zunächst ein Entwurf."
+    },
+    "dnx-balloon-bookmark-reload": {
+      "topic": "sondes",
+      "text": "Die vorhandene Bookmarkliste neu lesen; keine neuen Frequenzen erfinden und keine Quellbookmarks ändern."
+    },
+    "dnx-balloon-freq": {
+      "topic": "sondes",
+      "text": "Geplante Sondenfrequenz prüfen. Erst Anwenden/Start übernimmt die Einstellung."
+    },
+    "dnx-balloon-mode": {
+      "topic": "sondes",
+      "text": "Den zum tatsächlichen Sondensignal passenden Decoder wählen, etwa RS41 oder DFM9."
+    },
+    "dnx-balloon-start": {
+      "topic": "sondes",
+      "text": "Sondenempfang bewusst starten. Frequenz und Decoder prüfen; einen nötigen Profilwechsel gesondert bestätigen."
+    },
+    "dnx-balloon-apply": {
+      "topic": "sondes",
+      "text": "Geprüften Frequenz-/Decoderentwurf anwenden. Nötigen Profilwechsel bestätigen; Rechte und 30-s-Gastpause gelten."
+    },
+    "dnx-balloon-profiles": {
+      "topic": "sondes",
+      "text": "Ein passendes freigegebenes Profil für den gewählten Bookmark auswählen; bei mehreren Treffern selbst entscheiden."
+    },
+    "dnx-balloon-profile-check": {
+      "topic": "sondes",
+      "text": "Prüfen, welches Profil den Sondenbookmark abdeckt. Die Prüfung allein stimmt nicht ab."
+    },
+    "dnx-balloon-auto": {
+      "topic": "sondes",
+      "text": "Meldungen automatisch aktualisieren; das ersetzt keine ausdrückliche Frequenzübernahme."
+    },
+    "dnx-balloon-follow": {
+      "topic": "sondes",
+      "text": "Die Kartenansicht dem ausgewählten gemeldeten Ziel folgen lassen; keine fehlenden Koordinaten erzeugen."
+    },
+    "dnx-balloon-fit": {
+      "topic": "sondes",
+      "text": "Verfügbare Ziele in die Karte einpassen. Keine Frequenzänderung."
+    },
+    "dnx-balloon-csv": {
+      "topic": "sondes",
+      "text": "Vorhandene Sondendaten als CSV exportieren; Downloadrecht erforderlich."
+    },
+    "dnx-balloon-gpx": {
+      "topic": "sondes",
+      "text": "Vorhandene Positionsspuren als GPX exportieren; fehlende Positionen werden nicht ergänzt."
+    },
+    "dnx-sat-search": {
+      "topic": "satellites",
+      "text": "Satelliten nach Name oder NORAD suchen. Ein Suchtreffer ist noch kein Empfangsziel."
+    },
+    "dnx-sat-add": {
+      "topic": "satellites",
+      "text": "Ausgewählten Satelliten beobachten. Das startet nicht automatisch den passenden Funkempfang."
+    },
+    "dnx-sat-finder-freq": {
+      "topic": "doppler",
+      "text": "Geplante Downlinkfrequenz in MHz. Umsetzer/LO und Profilbereich vor einer Übernahme prüfen."
+    },
+    "dnx-sat-check-profile": {
+      "topic": "doppler",
+      "text": "Passendes freigegebenes Receiverprofil für die geplante Frequenz suchen; noch kein ungefragter Wechsel."
+    },
+    "dnx-sat-connect": {
+      "topic": "doppler",
+      "text": "Geprüfte Empfangsverbindung bewusst vorbereiten/übernehmen; einen nötigen Profilwechsel bestätigen."
+    },
+    "dnx-sat-start": {
+      "topic": "doppler",
+      "text": "Doppler-Nachführung bewusst starten. Kann wiederholt abstimmen und unterliegt Rechten/Gastpausen."
+    },
+    "dnx-sat-stop": {
+      "topic": "doppler",
+      "text": "Laufende Doppler-Nachführung stoppen; reine Kartenanimation ist davon getrennt."
+    },
+    "dnx-sat-stop-top": {
+      "topic": "doppler",
+      "text": "Doppler-Nachführung stoppen. Keine automatische Auswahl eines anderen Profils."
+    },
+    "dnx-sat-udp-copy": {
+      "topic": "doppler",
+      "text": "Angezeigten Befehl kopieren. Kopieren startet kein lokales Programm und sendet noch kein Audio."
+    },
+    "dnx-sat-wx-reload": {
+      "topic": "weather-sat",
+      "text": "Vorhandene eigene Wetterbilder neu einlesen; keine verpassten Signale nachträglich empfangen."
+    },
+    "dnx-sat-object-zoom-reset": {
+      "topic": "satellites",
+      "text": "Nur zusätzliche Objektgröße zurücksetzen. Kartenzoom und Bahnspur bleiben getrennt."
+    },
+    "dnx-sat-map": {
+      "topic": "satellites",
+      "text": "Berechnete Satellitenposition und Bahn ansehen. Die Darstellung ist kein Funkempfangsnachweis."
+    },
+    "dnx-weather-elevation": {
+      "topic": "weather-sat",
+      "text": "Mindesthöhe über dem Horizont für die Überflugplanung wählen; höherer Wert verkürzt das Sichtfenster."
+    },
+    "dnx-weather-reload": {
+      "topic": "weather-sat",
+      "text": "Verfügbare Bahndaten neu laden. Internetquelle und Datenalter beachten."
+    },
+    "dnx-viewport-button": {
+      "topic": "viewport",
+      "text": "FIT oder feste virtuelle Arbeitsfläche wählen. Nach Erstaktivierung Größen wechseln, ohne den Receiver neu zu laden."
+    },
+    "dnx-project-manager-button": {
+      "topic": "projects",
+      "text": "Projektübersicht mit Beschreibungen und Anleitungen öffnen. Dateien nur mit gültiger Downloadfreigabe herunterladen."
+    },
+    "dnx-master-qrm": {
+      "topic": "rf",
+      "text": "QRM-Pegelanzeige ein-/ausblenden. Messdurchläufe sind gesonderte echte Bedienaktionen."
+    },
+    "dnx-adc-knopf": {
+      "topic": "rf",
+      "text": "ADC-Pegelanzeige ein-/ausblenden. Übersteuerung beachten; nicht mit Lautstärke verwechseln."
+    },
+    "dnx-wfpro-contrast": {
+      "topic": "waterfall",
+      "text": "Farbkontrast des Wasserfalls ändern, nicht die reale HF-Verstärkung."
+    },
+    "dnx-wfpro-range": {
+      "topic": "waterfall",
+      "text": "Dargestellten Pegelbereich des Spektrums ändern. Das verstärkt das Empfangssignal nicht."
+    },
+    "dnx-wfpro-offset": {
+      "topic": "waterfall",
+      "text": "Pegelansicht nach oben/unten verschieben; keine Frequenzverschiebung und keine Antennenänderung."
+    },
+    "dnx-wfpro-pin": {
+      "topic": "waterfall",
+      "text": "Aktuelle Darstellungspegel für das Profil merken. Vorher bewusst prüfen."
+    },
+    "dnx-wfpro-reset": {
+      "topic": "waterfall",
+      "text": "Die zugehörigen Darstellungsregler zurücksetzen, nicht alle Receiver-/Kontoeinstellungen."
+    },
+    "dnx3d-pause": {
+      "topic": "waterfall3d",
+      "text": "3D-Darstellung pausieren/fortsetzen; der Audioempfang muss dadurch nicht stoppen."
+    },
+    "dnx3d-save": {
+      "topic": "waterfall3d",
+      "text": "3D-Ansicht als PNG speichern, keine vollständige IQ-Aufzeichnung."
+    },
+    "dnx3d-gleich": {
+      "topic": "waterfall3d",
+      "text": "3D-Darstellung an die 2D-Farben/Pegelangleichung koppeln; keine neue RF-Quelle."
+    },
+    "dnx3d-fps": {
+      "topic": "waterfall3d",
+      "text": "Maximale 3D-Bildrate festlegen. Höhere Werte benötigen mehr Rechen-/Grafikleistung."
+    },
+    "dnx-master-adsb": {
+      "topic": "airmarine",
+      "text": "ADS-B-Ansicht und Empfangsoptionen öffnen. Kartenansicht ist kein automatischer Empfangsstart."
+    },
+    "dnx-master-ais": {
+      "topic": "airmarine",
+      "text": "AIS-Ansicht und Empfangsoptionen öffnen. Ansichts- und Bedienrechte sind getrennt."
+    },
+    "openwebrx-map-colormode": {
+      "topic": "maps",
+      "text": "Kartenmarkierungen nach Band, Empfangsart oder ohne Einfärbung darstellen."
+    },
+    "openwebrx-panel-volume": {
+      "topic": "audio",
+      "text": "Wiedergabelautstärke ändern. Das ändert weder HF-Gain noch Signalpegel am Empfänger."
+    },
+    "openwebrx-tuning-step-listbox": {
+      "topic": "receiver",
+      "text": "Schrittweite der Abstimmung wählen. Ein Schritt kann eine echte Frequenzänderung auslösen."
+    },
+    "openwebrx-panel-nr": {
+      "topic": "audio",
+      "text": "Rauschminderung für die Wiedergabe einstellen. Zu starke Bearbeitung kann Nutzsignale beeinträchtigen."
+    },
+    "dxcluster-btn-refresh": {
+      "topic": "dx",
+      "text": "Verfügbare DX-Spots aktualisieren; eine fremde Meldung ist keine lokale Empfangsgarantie."
+    },
+    "audio-filter-graph-check": {
+      "topic": "audio",
+      "text": "Audiofilterdiagramm anzeigen/verbergen; nicht mit dem HF-Spektrum verwechseln."
+    },
+    "dnx-nav-tools": {
+      "topic": "fft-tools",
+      "text": "FFT-Werkzeuge wie Verlauf, Messcursor, Signalerkennung und Band Scope öffnen."
+    },
+    "dnx-nav-waterfall": {
+      "topic": "waterfall3d",
+      "text": "Klassischen/3D-Wasserfall, gemeinsame Darstellung und CUBE-Optionen öffnen."
+    },
+    "dnx-allhide-btn": {
+      "topic": "windows",
+      "text": "Werkzeugansichten ausblenden; das ist keine pauschale Empfangs-/Decoder-Stoppaktion."
+    },
+    "dnx-styler-launch": {
+      "topic": "styler",
+      "text": "Darstellung und Werkzeugoptionen öffnen. Lokale und gemeinsam bezeichnete Standards unterscheiden."
+    },
+    "dnx-fm-launch": {
+      "topic": "scanner",
+      "text": "Favoriten-/Scanner-Manager öffnen. Ein Scanstart benötigt ein eigenes Bedienrecht."
+    },
+    "name": {
+      "topic": "bookmarks",
+      "text": "Namen für den Bookmarkentwurf eingeben; erst Speichern schreibt den Eintrag."
+    },
+    "frequency": {
+      "topic": "bookmarks",
+      "text": "Bookmarkfrequenz in Hz eingeben. MHz-Werte vorher korrekt umrechnen."
+    },
+    "modulation": {
+      "topic": "bookmarks",
+      "text": "Zum Bookmark passende Modulation bzw. Decoderformat wählen."
+    },
+    "underlying": {
+      "topic": "bookmarks",
+      "text": "Passende Basisdemodulation für den gewählten digitalen Modus wählen."
+    },
+    "description": {
+      "topic": "bookmarks",
+      "text": "Ergänzende Beschreibung des Bookmarkentwurfs eintragen; keine privaten Schlüssel speichern."
+    },
+    "scannable": {
+      "topic": "bookmarks",
+      "text": "Bookmark für den Scanner kennzeichnen. Das erteilt kein Scanner-Bedienrecht."
+    },
+    "search-text": {
+      "topic": "bookmarks",
+      "text": "Vorhandene Bookmarks nach dem eingegebenen Suchtext filtern."
+    },
+    "fm-dwell": {
+      "topic": "scanner",
+      "text": "Verweilzeit pro Scanfrequenz. Sehr kurze Werte erzeugen häufige Abstimmungen."
+    },
+    "fm-thr": {
+      "topic": "scanner",
+      "text": "Schwelle für die scannerinterne Signalerkennung. Ein Pegeltreffer ist keine Stationsidentifikation."
+    },
+    "fm-hold": {
+      "topic": "scanner",
+      "text": "Haltezeit bei einem erkannten Signal. Von der normalen Verweilzeit zu unterscheiden."
+    },
+    "fm-rstart": {
+      "topic": "scanner",
+      "text": "Untere Frequenzgrenze für den geplanten Scanbereich; Einheit und Profilbereich prüfen."
+    },
+    "fm-rend": {
+      "topic": "scanner",
+      "text": "Obere Frequenzgrenze für den geplanten Scanbereich; nicht außerhalb des erlaubten Profils scannen."
+    },
+    "fm-step": {
+      "topic": "scanner",
+      "text": "Abstand der Frequenzen im Bereichsscan. Muss zu Bereich und gewünschter Auflösung passen."
+    },
+    "fm-file": {
+      "topic": "scanner",
+      "text": "CSV-/JSON-Datei zum Import auswählen. Inhalt vor Übernahme prüfen; keine automatische Empfangsfreigabe."
+    }
+  },
+  "label_rules": [
+    {
+      "pattern": "Vorwarnung|Sichtfenster",
+      "topic": "alarms",
+      "text": "Berechnete Überflug-Vorwarnung einstellen. Das ist getrennt von tatsächlich empfangenen Decoderereignissen."
+    },
+    {
+      "pattern": "Sprachausgabe",
+      "topic": "alarms",
+      "text": "Ansagen ein-/ausschalten bzw. testen. Sprachausgabe ist von Sprachbefehlen und realem Empfang getrennt."
+    },
+    {
+      "pattern": "Sprachbefehle|Befehl.*vorbereiten|Befehl.*prüfen",
+      "topic": "voice",
+      "text": "Sprach-/Textbefehl vorbereiten. Empfangsänderungen erst nach sichtbarer Klickbestätigung; Rechte bleiben maßgeblich."
+    },
+    {
+      "pattern": "Mikrofon",
+      "topic": "voice",
+      "text": "Mikrofon erst nach Datenschutz-Zustimmung starten. Browser kann externe Spracherkennung verwenden; HTTPS/Freigaben nötig."
+    },
+    {
+      "pattern": "API.?Key|Token|Schlüssel",
+      "topic": "maps",
+      "text": "Persönlichen Schlüssel nur für den passenden Anbieter verwenden; Rechte/Kontingent prüfen und nicht veröffentlichen."
+    },
+    {
+      "pattern": "Ort.*PLZ|PLZ.*Ort|Ort suchen|Standort lokal|Alarmstandort",
+      "topic": "location",
+      "text": "Eigenen Ort bzw. PLZ wählen und Ergebnis prüfen. Nur der jeweilige Browser-/Werkzeugstandort wird gesetzt."
+    },
+    {
+      "pattern": "Breite|Latitude",
+      "topic": "location",
+      "text": "Geografische Breite in Grad, Nord positiv/Süd negativ. Nicht mit der Länge vertauschen."
+    },
+    {
+      "pattern": "Länge|Longitude",
+      "topic": "location",
+      "text": "Geografische Länge in Grad, Ost positiv/West negativ. Nicht mit der Breite vertauschen."
+    },
+    {
+      "pattern": "Locator",
+      "topic": "location",
+      "text": "Optionalen Maidenhead-Locator statt einer Orts-/PLZ-Suche verwenden. Ergebnis auf Plausibilität prüfen."
+    },
+    {
+      "pattern": "Kartenquelle",
+      "topic": "maps",
+      "text": "Bild-/Kachelquelle der Karte wählen. Manche Anbieter benötigen einen persönlichen Schlüssel."
+    },
+    {
+      "pattern": "3D.Gelände",
+      "topic": "maps",
+      "text": "Höhenoberfläche wählen. Ellipsoid ist keylos und glatt; echtes Gelände benötigt eine verfügbare Quelle."
+    },
+    {
+      "pattern": "Freie Standardkarte",
+      "topic": "maps",
+      "text": "Zur freien Kartengrundlage ohne persönlichen Anbieterkey wechseln."
+    },
+    {
+      "pattern": "Standort|QTH",
+      "topic": "location",
+      "text": "Persönlichen Standort dieses Werkzeugs anzeigen/setzen. Alarm- und Kartenstandorte bleiben getrennt."
+    },
+    {
+      "pattern": "Maximum halten",
+      "topic": "waterfall3d",
+      "text": "Bisherige Maximalpegel für die Darstellung halten; keine zusätzliche HF-Aufzeichnung."
+    },
+    {
+      "pattern": "Bild speichern|PNG",
+      "topic": "waterfall3d",
+      "text": "Ansicht als Grafik speichern. Das ist keine vollständige IQ-/Audioaufzeichnung; Downloadrechte beachten."
+    },
+    {
+      "pattern": "CSV|GPX|Export",
+      "topic": "projects",
+      "text": "Vorhandene Daten in eine Datei exportieren. Format und Downloadrecht beachten; keine fehlenden Daten ergänzen."
+    },
+    {
+      "pattern": "Import",
+      "topic": "scanner",
+      "text": "Daten zum Import vorbereiten. Vor Übernahme Format, Einheiten und Dubletten prüfen."
+    },
+    {
+      "pattern": "Anmelden|Registrieren",
+      "topic": "guest",
+      "text": "Konto/Anmeldung öffnen. Für häufigere Bedienung mit einem aktiven freigeschalteten Konto anmelden."
+    },
+    {
+      "pattern": "Admin.Logbuch|Sperren|Aktivität 24",
+      "topic": "guest",
+      "text": "Geschützte Verwaltungs-/Protokollansicht öffnen, sofern das entsprechende Rollenrecht vorliegt."
+    }
+  ],
+  "documents": [
+    {
+      "key": "handbuch",
+      "id": "help-handbuch",
+      "title": "Anleitung DNX: DNX Bedienhandbuch – Hilfeübersicht und alle Decoder",
+      "topics": [
+        "start",
+        "receiver",
+        "profiles",
+        "guest",
+        "bookmarks",
+        "scanner",
+        "decoder",
+        "decoder-text",
+        "timecodes",
+        "satellites",
+        "doppler",
+        "weather-sat",
+        "sondes",
+        "maps",
+        "location",
+        "airmarine",
+        "weather",
+        "alarms",
+        "voice",
+        "waterfall",
+        "waterfall3d",
+        "fft-tools",
+        "viewport",
+        "windows",
+        "styler",
+        "audio",
+        "rf",
+        "solar",
+        "dab",
+        "dx",
+        "remote",
+        "projects",
+        "troubleshooting",
+        "mode-nfm",
+        "mode-wfm",
+        "mode-am",
+        "mode-lsb",
+        "mode-usb",
+        "mode-cw",
+        "mode-sam",
+        "mode-bcfm",
+        "mode-iq",
+        "mode-dmr",
+        "mode-dstar",
+        "mode-nxdn",
+        "mode-ysf",
+        "mode-p25",
+        "mode-m17",
+        "mode-freedv",
+        "mode-tetra",
+        "mode-pmr",
+        "mode-radel",
+        "mode-radeu",
+        "mode-drm",
+        "mode-dab",
+        "mode-hdr",
+        "mode-bpsk31",
+        "mode-bpsk63",
+        "mode-rtty170",
+        "mode-rtty450",
+        "mode-rtty85",
+        "mode-sitorb",
+        "mode-navtex",
+        "mode-dsc",
+        "mode-vhf-dsc",
+        "mode-ft8",
+        "mode-ft4",
+        "mode-jt65",
+        "mode-jt9",
+        "mode-wspr",
+        "mode-fst4",
+        "mode-fst4w",
+        "mode-q65",
+        "mode-msk144",
+        "mode-js8",
+        "mode-packet",
+        "mode-ais",
+        "mode-page",
+        "mode-cwdecoder",
+        "mode-dcf77",
+        "mode-jjy",
+        "mode-msf",
+        "mode-als162",
+        "mode-qo100cw",
+        "mode-qo100bpsk400",
+        "mode-cwskimmer",
+        "mode-rttyskimmer",
+        "mode-sstv",
+        "mode-fax",
+        "mode-selcall",
+        "mode-zvei",
+        "mode-eas",
+        "mode-ism",
+        "mode-wmbus",
+        "mode-hfdl",
+        "mode-vdl2",
+        "mode-acars",
+        "mode-adsb",
+        "mode-uat",
+        "mode-lora-wan",
+        "mode-lora-aprs",
+        "mode-lora-fanet",
+        "mode-meshtastic",
+        "mode-meshcore",
+        "mode-meshcom",
+        "mode-sonde-rs41",
+        "mode-sonde-dfm9",
+        "mode-sonde-dfm17",
+        "mode-sonde-mts01",
+        "mode-sonde-m10",
+        "mode-sonde-m20",
+        "mode-mt63-500-s",
+        "mode-mt63-500-l",
+        "mode-mt63-1000-s",
+        "mode-mt63-1000-l",
+        "mode-mt63-2000-s",
+        "mode-mt63-2000-l",
+        "mode-contestia8-250",
+        "mode-contestia16-500",
+        "mode-olivia8-250",
+        "mode-olivia16-500",
+        "mode-mfsk16",
+        "mode-mfsk32",
+        "mode-feldhell",
+        "mode-sat-ao73",
+        "mode-meteor-lrpt",
+        "mode-meteor-lrpt80",
+        "mode-elektro-lrit"
+      ]
+    },
+    {
+      "key": "gast-rechte",
+      "id": "help-gast-rechte",
+      "title": "Anleitung DNX: Gastpausen, Konten und Profilrechte",
+      "topics": [
+        "guest",
+        "profiles",
+        "projects"
+      ]
+    },
+    {
+      "key": "zusatzdecoder",
+      "id": "help-zusatzdecoder",
+      "title": "Anleitung DNX: 24 Zusatzdecoder – Auswahl, Empfang und Ausgaben",
+      "topics": [
+        "decoder",
+        "decoder-text",
+        "timecodes",
+        "mode-vhf-dsc",
+        "mode-dcf77",
+        "mode-jjy",
+        "mode-msf",
+        "mode-als162",
+        "mode-qo100cw",
+        "mode-qo100bpsk400",
+        "mode-mt63-500-s",
+        "mode-mt63-500-l",
+        "mode-mt63-1000-s",
+        "mode-mt63-1000-l",
+        "mode-mt63-2000-s",
+        "mode-mt63-2000-l",
+        "mode-contestia8-250",
+        "mode-contestia16-500",
+        "mode-olivia8-250",
+        "mode-olivia16-500",
+        "mode-mfsk16",
+        "mode-mfsk32",
+        "mode-feldhell",
+        "mode-sat-ao73",
+        "mode-meteor-lrpt",
+        "mode-meteor-lrpt80",
+        "mode-elektro-lrit"
+      ]
+    },
+    {
+      "key": "standarddecoder",
+      "id": "help-standarddecoder",
+      "title": "Anleitung DNX: Standarddecoder und Empfangsarten – Formatübersicht",
+      "topics": [
+        "receiver",
+        "decoder",
+        "mode-nfm",
+        "mode-wfm",
+        "mode-am",
+        "mode-lsb",
+        "mode-usb",
+        "mode-cw",
+        "mode-sam",
+        "mode-bcfm",
+        "mode-iq",
+        "mode-dmr",
+        "mode-dstar",
+        "mode-nxdn",
+        "mode-ysf",
+        "mode-p25",
+        "mode-m17",
+        "mode-freedv",
+        "mode-tetra",
+        "mode-pmr",
+        "mode-radel",
+        "mode-radeu",
+        "mode-drm",
+        "mode-dab",
+        "mode-hdr",
+        "mode-bpsk31",
+        "mode-bpsk63",
+        "mode-rtty170",
+        "mode-rtty450",
+        "mode-rtty85",
+        "mode-sitorb",
+        "mode-navtex",
+        "mode-dsc",
+        "mode-ft8",
+        "mode-ft4",
+        "mode-jt65",
+        "mode-jt9",
+        "mode-wspr",
+        "mode-fst4",
+        "mode-fst4w",
+        "mode-q65",
+        "mode-msk144",
+        "mode-js8",
+        "mode-packet",
+        "mode-ais",
+        "mode-page",
+        "mode-cwdecoder",
+        "mode-cwskimmer",
+        "mode-rttyskimmer",
+        "mode-sstv",
+        "mode-fax",
+        "mode-selcall",
+        "mode-zvei",
+        "mode-eas",
+        "mode-ism",
+        "mode-wmbus",
+        "mode-hfdl",
+        "mode-vdl2",
+        "mode-acars",
+        "mode-adsb",
+        "mode-uat",
+        "mode-lora-wan",
+        "mode-lora-aprs",
+        "mode-lora-fanet",
+        "mode-meshtastic",
+        "mode-meshcore",
+        "mode-meshcom",
+        "mode-sonde-rs41",
+        "mode-sonde-dfm9",
+        "mode-sonde-dfm17",
+        "mode-sonde-mts01",
+        "mode-sonde-m10",
+        "mode-sonde-m20"
+      ]
+    },
+    {
+      "key": "satelliten",
+      "id": "help-satelliten",
+      "title": "Anleitung DNX: Satelliten, Sat-Finder und Doppler",
+      "topics": [
+        "satellites",
+        "doppler",
+        "weather-sat"
+      ]
+    },
+    {
+      "key": "sonden",
+      "id": "help-sonden",
+      "title": "Anleitung DNX: Wettersonden – Bookmarks, Profile und Karten",
+      "topics": [
+        "sondes",
+        "bookmarks",
+        "location"
+      ]
+    },
+    {
+      "key": "karten",
+      "id": "help-karten",
+      "title": "Anleitung DNX: 2D/3D-Karten, Anbieter und persönliche API-Keys",
+      "topics": [
+        "maps",
+        "location",
+        "weather",
+        "airmarine"
+      ]
+    },
+    {
+      "key": "sprache",
+      "id": "help-sprache",
+      "title": "Anleitung DNX: Alarme, Sprachausgabe und bestätigte Sprachbefehle",
+      "topics": [
+        "alarms",
+        "voice",
+        "location"
+      ]
+    },
+    {
+      "key": "viewport",
+      "id": "help-viewport",
+      "title": "Anleitung DNX: Viewport, Fenster und Decoder-Startverhalten",
+      "topics": [
+        "viewport",
+        "windows",
+        "decoder"
+      ]
+    },
+    {
+      "key": "profile",
+      "id": "help-profile",
+      "title": "Anleitung DNX: Profilübersicht, Dienstsymbole und Bookmarks",
+      "topics": [
+        "profiles",
+        "bookmarks",
+        "guest"
+      ]
+    },
+    {
+      "key": "scanner",
+      "id": "help-scanner",
+      "title": "Anleitung DNX: Favoriten, Scanner und Datenaustausch",
+      "topics": [
+        "scanner",
+        "bookmarks",
+        "projects"
+      ]
+    },
+    {
+      "key": "anzeige",
+      "id": "help-anzeige",
+      "title": "Anleitung DNX: Wasserfall, Spektrum, 3D/CUBE und FFT-Werkzeuge",
+      "topics": [
+        "waterfall",
+        "waterfall3d",
+        "fft-tools",
+        "styler"
+      ]
+    },
+    {
+      "key": "audio-messung",
+      "id": "help-audio-messung",
+      "title": "Anleitung DNX: Audio, EQ, ADC, HF-Gain und QRM",
+      "topics": [
+        "audio",
+        "rf",
+        "solar"
+      ]
+    },
+    {
+      "key": "weitere",
+      "id": "help-weitere",
+      "title": "Anleitung DNX: Weitere Werkzeuge und systematische Fehlersuche",
+      "topics": [
+        "dx",
+        "dab",
+        "remote",
+        "troubleshooting",
+        "start"
+      ]
+    }
+  ],
+  "privacy": "Keine Hilfe liest Passwörter, API-Keys, Eingabewerte oder private Empfangsinhalte aus. Externe Frames haben eigene Hilfe."
+}
